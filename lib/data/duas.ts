@@ -1632,7 +1632,7 @@ export const DUAS: Dua[] = [
     source: 'Surah al-Ikhlas 112, al-Falaq 113, an-Nas 114; Sunan Abi Dawud 5082, Jami at-Tirmidhi 3575, hasan sahih',
     category: 'morning-evening',
     occasion: 'Every morning after Fajr and every evening after Asr; also before sleep',
-    virtue: "The Prophet ﷺ said to Uqba ibn Amir: 'Recite the three, say them three times in the morning and three times in the evening; they will suffice you against everything.' Al-Ikhlas equals one third of the Quran (Bukhari 5015).",
+    virtue: "The Prophet ﷺ said to Abdullah ibn Khubayb (ra): 'Recite the three, say them three times in the morning and three times in the evening; they will suffice you against everything.' Al-Ikhlas equals one third of the Quran (Bukhari 5015).",
   },
   {
     id: 'me-wudu-after',
@@ -1640,9 +1640,9 @@ export const DUAS: Dua[] = [
     arabic: "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ ، اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ ، وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
     transliteration: "Ashhadu an la ilaha illallahu wahdahu la sharika lah, wa ashhadu anna Muhammadan 'abduhu wa rasuluh. Allahumma-j'alni minat-tawwabin, waj'alni minal-mutatahhirin.",
     meaning: 'I bear witness that there is no god but Allah alone, He has no partner, and I bear witness that Muhammad is His servant and messenger. O Allah, make me among the repentant and the purified.',
-    source: 'Sahih Muslim 234, Jami at-Tirmidhi 55',
+    source: 'Sahih Muslim 234 (the testimony of faith); Jami at-Tirmidhi 55 (adds the closing request to be among the repentant and the purified)',
     category: 'morning-evening',
-    occasion: 'Immediately after completing the wudu, facing the qiblah with the eyes raised to the sky',
+    occasion: 'Immediately after completing the wudu',
     virtue: "The Prophet ﷺ said: 'Whoever performs wudu perfectly and then says this, the eight gates of Paradise are opened for him and he may enter through whichever he wishes.'",
   },
   {
@@ -1653,7 +1653,7 @@ export const DUAS: Dua[] = [
     meaning: "O Allah, I seek Your guidance by Your knowledge, and I seek Your power by Your ability, and I ask You from Your great bounty. For You are able and I am not, You know and I do not, and You are the Knower of the unseen. O Allah, if You know this matter is good for me in my religion, my life, and the outcome of my affair, then decree it for me, make it easy for me, and bless it for me. And if You know this matter is bad for me in my religion, my life, and the outcome of my affair, then turn it from me and turn me from it; and decree for me what is good wherever it is, and then make me content with it.",
     source: 'Sahih al-Bukhari 6382, 7390',
     category: 'morning-evening',
-    occasion: 'When faced with any lawful decision, marriage, job, purchase, journey, after praying two rakat outside prayer times',
+    occasion: 'When faced with any lawful decision, such as marriage, a job, a purchase or a journey, after praying two non-obligatory rak\'ahs',
     virtue: "Jabir (ra) said: 'The Prophet ﷺ used to teach us Istikharah in all matters as he used to teach us a Surah of the Quran.' Note: at the mention of 'this matter', the person should think of the actual decision they are making.",
   },
   {
