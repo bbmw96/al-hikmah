@@ -1206,10 +1206,10 @@ export const DUAS: Dua[] = [
     arabic: "حَسْبِيَ اللَّهُ وَنِعْمَ الْوَكِيلُ",
     transliteration: "Hasbiyallahu wa ni'mal wakil.",
     meaning: 'Sufficient for me is Allah, and the best of guardians is He.',
-    source: 'Sahih al-Bukhari 4563, the Prophet ﷺ said this is what Ibrahim ﷺ said when thrown into the fire',
+    source: 'Sahih al-Bukhari 4564 and 4563, Ibn Abbas (ra) reported this as what Ibrahim ﷺ said when thrown into the fire',
     category: 'from-prophets',
     occasion: 'When cornered, when trials mount, when human help is impossible',
-    virtue: "Ibrahim ﷺ was catapulted into a huge fire lit by Nimrud. He said Hasbiyallahu wa ni'mal wakil, and Allah commanded the fire: 'Be coolness and peace for Ibrahim' (Anbiya 21:69). The believers at Uhud, gripped with fear, said the same words, and Allah returned them safely with favour and grace (Al Imran 3:174).",
+    virtue: "Ibrahim ﷺ was catapulted into a huge fire lit by Nimrud. He said Hasbiyallahu wa ni'mal wakil, and Allah commanded the fire: 'Be coolness and peace for Ibrahim' (Anbiya 21:69). After Uhud, when the believers were warned that the enemy had gathered against them, they said Hasbunallahu wa ni'mal wakil, and they returned with favour and grace from Allah, untouched by harm (Al Imran 3:173-174).",
   },
   {
     id: 'prophet-yusuf-prison',
