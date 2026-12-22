@@ -80,14 +80,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '2:255',
-        arabic: 'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ',
-        translation: 'Allah, there is no deity except Him, the Ever-Living, the Sustainer of existence.',
+        arabic: 'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ',
+        translation: 'Allah, there is no deity except Him, the Ever-Living, the Sustainer of all existence. Neither drowsiness nor sleep overtakes Him. To Him belongs all that is in the heavens and all that is on the earth. Who is there that can intercede with Him except by His permission? He knows what is before them and what is behind them, and they grasp nothing of His knowledge except what He wills. His Kursi extends over the heavens and the earth, and preserving them does not tire Him. He is the Most High, the Most Great.',
         context: 'Ayat al-Kursi, revealed in Madinah. The Prophet declared this the greatest verse of the Quran because it describes the all-encompassing attributes of Allah most comprehensively.'
       },
       {
         reference: '2:285-286',
-        arabic: 'آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ',
-        translation: 'The Messenger has believed in what was revealed to him from his Lord, and so have the believers.',
+        arabic: 'آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ ۝ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ',
+        translation: 'The Messenger has believed in what was sent down to him from his Lord, and so have the believers. Each of them has believed in Allah, His angels, His books and His messengers, saying: We make no distinction between any of His messengers. And they say: We hear and we obey. Grant us Your forgiveness, our Lord, and to You is the final return. Allah does not burden any soul beyond what it can bear. It will have the good it has earned, and it will bear the evil it has earned. Our Lord, do not take us to task if we forget or make a mistake. Our Lord, do not lay upon us a burden like the one You laid upon those before us. Our Lord, do not burden us with what we have no strength to bear. Pardon us, forgive us and have mercy on us. You are our Protector, so give us victory over the disbelieving people.',
         context: 'These closing verses of Al-Baqarah were revealed on the Night of the Isra and Miraj, as a gift to the Prophet from Allah, and are recommended to be recited every night.'
       }
     ],
@@ -115,14 +115,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '3:7',
-        arabic: 'هُوَ الَّذِي أَنزَلَ عَلَيْكَ الْكِتَابَ مِنْهُ آيَاتٌ مُّحْكَمَاتٌ',
-        translation: 'It is He who has sent down to you the Book; in it are verses that are precise, they are the foundation of the Book.',
+        arabic: 'هُوَ الَّذِي أَنْزَلَ عَلَيْكَ الْكِتَابَ مِنْهُ آيَاتٌ مُحْكَمَاتٌ هُنَّ أُمُّ الْكِتَابِ وَأُخَرُ مُتَشَابِهَاتٌ ۖ فَأَمَّا الَّذِينَ فِي قُلُوبِهِمْ زَيْغٌ فَيَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ ابْتِغَاءَ الْفِتْنَةِ وَابْتِغَاءَ تَأْوِيلِهِ ۗ وَمَا يَعْلَمُ تَأْوِيلَهُ إِلَّا اللَّهُ ۗ وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ كُلٌّ مِنْ عِنْدِ رَبِّنَا ۗ وَمَا يَذَّكَّرُ إِلَّا أُولُو الْأَلْبَابِ',
+        translation: 'It is He who has sent down to you the Book. In it are verses that are precise in meaning, which are the foundation of the Book, and others that are open to interpretation. As for those in whose hearts is deviation, they follow the part that is open to interpretation, seeking discord and seeking to interpret it. None knows its true interpretation except Allah. And those firmly grounded in knowledge say: We believe in it, all of it is from our Lord. Yet none will take heed except people of understanding.',
         context: 'This verse was revealed to address those who followed ambiguous verses to create confusion. It establishes the principle of referring unclear matters to clear foundational texts.'
       },
       {
         reference: '3:190-191',
-        arabic: 'إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ',
-        translation: 'Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.',
+        arabic: 'إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ ۝ الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ',
+        translation: 'Indeed, in the creation of the heavens and the earth and in the alternation of night and day there are signs for people of understanding: those who remember Allah while standing, sitting and lying on their sides, and who reflect on the creation of the heavens and the earth, saying: Our Lord, You did not create this without purpose. Glory be to You, so protect us from the punishment of the Fire.',
         context: 'The Prophet (peace be upon him) wept upon these verses being revealed and said: "Woe to whoever recites these but does not reflect upon them."'
       }
     ],
@@ -151,14 +151,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '4:1',
-        arabic: 'يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُم مِّن نَّفْسٍ وَاحِدَةٍ',
-        translation: 'O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women.',
+        arabic: 'يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَخَلَقَ مِنْهَا زَوْجَهَا وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَاءً ۚ وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالْأَرْحَامَ ۚ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا',
+        translation: 'O mankind, be mindful of your Lord, who created you from a single soul, created from it its mate, and spread from the two of them many men and women. Be mindful of Allah, in whose name you ask things of one another, and honour the ties of kinship. Indeed, Allah is ever watching over you.',
         context: 'This verse establishes the common human origin and equal dignity of all people before Allah, forming the moral foundation for the surah\'s many social laws.'
       },
       {
         reference: '4:59',
-        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنكُمْ',
-        translation: 'O you who have believed, obey Allah and obey the Messenger and those in authority among you.',
+        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنْكُمْ ۖ فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ إِنْ كُنْتُمْ تُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ ۚ ذَٰلِكَ خَيْرٌ وَأَحْسَنُ تَأْوِيلًا',
+        translation: 'O you who believe, obey Allah, and obey the Messenger and those in authority among you. If you disagree about anything, refer it to Allah and the Messenger, if you truly believe in Allah and the Last Day. That is better and leads to the best outcome.',
         context: 'Revealed to address disputes arising in the community. This verse establishes the hierarchy of authority in Islam and the mechanism for resolving disagreements.'
       }
     ],
@@ -186,14 +186,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '5:3',
-        arabic: 'الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي',
-        translation: 'This day I have perfected for you your religion and completed My favour upon you and have approved for you Islam as religion.',
+        arabic: 'حُرِّمَتْ عَلَيْكُمُ الْمَيْتَةُ وَالدَّمُ وَلَحْمُ الْخِنْزِيرِ وَمَا أُهِلَّ لِغَيْرِ اللَّهِ بِهِ وَالْمُنْخَنِقَةُ وَالْمَوْقُوذَةُ وَالْمُتَرَدِّيَةُ وَالنَّطِيحَةُ وَمَا أَكَلَ السَّبُعُ إِلَّا مَا ذَكَّيْتُمْ وَمَا ذُبِحَ عَلَى النُّصُبِ وَأَنْ تَسْتَقْسِمُوا بِالْأَزْلَامِ ۚ ذَٰلِكُمْ فِسْقٌ ۗ الْيَوْمَ يَئِسَ الَّذِينَ كَفَرُوا مِنْ دِينِكُمْ فَلَا تَخْشَوْهُمْ وَاخْشَوْنِ ۚ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا ۚ فَمَنِ اضْطُرَّ فِي مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍ لِإِثْمٍ ۙ فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ',
+        translation: 'Forbidden to you are carrion, blood, the flesh of swine, and what has been dedicated to other than Allah; animals killed by strangling, by a violent blow, by a fall or by goring, and those partly eaten by a wild beast, except what you are able to slaughter properly; and animals sacrificed on stone altars. It is also forbidden to seek a decision by casting arrows. That is grave disobedience. This day those who disbelieve have despaired of overcoming your religion, so do not fear them, but fear Me. This day I have perfected your religion for you, completed My favour upon you and approved Islam as your religion. But whoever is forced by severe hunger, with no inclination towards sin, then indeed Allah is Most Forgiving, Most Merciful.',
         context: 'Revealed on the Day of Arafah during the Farewell Pilgrimage. When Umar heard this verse, he wept, understanding that the completion of revelation signalled the approaching end of the Prophet\'s earthly life.'
       },
       {
         reference: '5:32',
-        arabic: 'مَن قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا',
-        translation: 'Whoever kills a soul unless for a soul or for corruption done in the land, it is as if he had slain mankind entirely.',
+        arabic: 'مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِي إِسْرَائِيلَ أَنَّهُ مَنْ قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا ۚ وَلَقَدْ جَاءَتْهُمْ رُسُلُنَا بِالْبَيِّنَاتِ ثُمَّ إِنَّ كَثِيرًا مِنْهُمْ بَعْدَ ذَٰلِكَ فِي الْأَرْضِ لَمُسْرِفُونَ',
+        translation: 'Because of that, We decreed for the Children of Israel that whoever kills a soul, other than in retribution for a soul or for spreading corruption in the land, it is as though he had killed all of mankind. And whoever saves a life, it is as though he had saved all of mankind. Our messengers came to them with clear proofs, yet even after that many of them went on committing excesses in the land.',
         context: 'This verse, originally stated to the Children of Israel, was revealed to affirm the sanctity of human life in Islam and to respond to acts of violence in Madinah.'
       }
     ],
@@ -221,8 +221,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '6:79',
-        arabic: 'إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا',
-        translation: 'Indeed, I have turned my face toward He who created the heavens and the earth, inclining toward truth, and I am not of those who associate others with Allah.',
+        arabic: 'إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا ۖ وَمَا أَنَا مِنَ الْمُشْرِكِينَ',
+        translation: 'Indeed, I have turned my face towards Him who created the heavens and the earth, inclining to the truth, and I am not one of those who associate others with Allah.',
         context: 'Ibrahim\'s declaration of pure monotheism after observing the stars, moon, and sun and rejecting them as objects of worship. This verse is the pinnacle of the Quranic argument for tawhid through rational reflection.'
       },
       {
@@ -256,14 +256,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '7:54',
-        arabic: 'إِنَّ رَبَّكُمُ اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ',
-        translation: 'Indeed, your Lord is Allah, who created the heavens and the earth in six days.',
+        arabic: 'إِنَّ رَبَّكُمُ اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ يُغْشِي اللَّيْلَ النَّهَارَ يَطْلُبُهُ حَثِيثًا وَالشَّمْسَ وَالْقَمَرَ وَالنُّجُومَ مُسَخَّرَاتٍ بِأَمْرِهِ ۗ أَلَا لَهُ الْخَلْقُ وَالْأَمْرُ ۗ تَبَارَكَ اللَّهُ رَبُّ الْعَالَمِينَ',
+        translation: 'Indeed, your Lord is Allah, who created the heavens and the earth in six days and then rose over the Throne. He covers the day with the night, which pursues it swiftly. The sun, the moon and the stars are all subject to His command. Truly, His are the creation and the command. Blessed is Allah, Lord of the worlds.',
         context: 'This verse about the creation of the cosmos was revealed to establish Allah\'s absolute sovereignty and to refute the polytheist claim that other beings shared in divine power or creation.'
       },
       {
         reference: '7:172',
-        arabic: 'وَإِذْ أَخَذَ رَبُّكَ مِن بَنِي آدَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰ أَنفُسِهِمْ',
-        translation: 'And when your Lord took from the children of Adam, from their loins, their descendants and made them testify of themselves: Am I not your Lord? They said: Yes, we have testified.',
+        arabic: 'وَإِذْ أَخَذَ رَبُّكَ مِنْ بَنِي آدَمَ مِنْ ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰ أَنْفُسِهِمْ أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا بَلَىٰ ۛ شَهِدْنَا ۛ أَنْ تَقُولُوا يَوْمَ الْقِيَامَةِ إِنَّا كُنَّا عَنْ هَٰذَا غَافِلِينَ',
+        translation: 'And when your Lord brought forth from the children of Adam, from their loins, their descendants and made them testify concerning themselves: Am I not your Lord? They said: Yes indeed, we testify. This was so that you could not say on the Day of Resurrection: We were unaware of this.',
         context: 'The verse of the primordial covenant (Mithaq), describing how all human souls testified to Allah\'s lordship before being sent into the world. This verse explains the innate human disposition (fitra) toward monotheism.'
       }
     ],
@@ -291,14 +291,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '8:17',
-        arabic: 'فَلَمْ تَقْتُلُوهُمْ وَلَٰكِنَّ اللَّهَ قَتَلَهُمْ وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ',
-        translation: 'And you did not kill them, but it was Allah who killed them. And you threw not when you threw, but it was Allah who threw.',
+        arabic: 'فَلَمْ تَقْتُلُوهُمْ وَلَٰكِنَّ اللَّهَ قَتَلَهُمْ ۚ وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ ۚ وَلِيُبْلِيَ الْمُؤْمِنِينَ مِنْهُ بَلَاءً حَسَنًا ۚ إِنَّ اللَّهَ سَمِيعٌ عَلِيمٌ',
+        translation: 'It was not you who killed them, but Allah who killed them. And it was not you who threw when you threw, but Allah who threw, so that He might test the believers with a good test from Him. Indeed, Allah is All-Hearing, All-Knowing.',
         context: 'Revealed about the Prophet\'s action of throwing a handful of pebbles at the enemy at Badr, after which many of the enemy were blinded. This verse emphasises divine agency behind the apparent human action.'
       },
       {
         reference: '8:46',
-        arabic: 'وَأَطِيعُوا اللَّهَ وَرَسُولَهُ وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ',
-        translation: 'And obey Allah and His Messenger, and do not dispute and thus lose courage and let your strength depart.',
+        arabic: 'وَأَطِيعُوا اللَّهَ وَرَسُولَهُ وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ ۖ وَاصْبِرُوا ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ',
+        translation: 'Obey Allah and His Messenger, and do not dispute with one another, or you will lose courage and your strength will depart. And be patient. Indeed, Allah is with those who are patient.',
         context: 'Revealed as a direct lesson from Badr and as a warning ahead of future battles, specifically addressing what later led to the Muslim setback at Uhud when some archers disobeyed the Prophet\'s orders.'
       }
     ]
@@ -325,14 +325,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '9:40',
-        arabic: 'إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا',
-        translation: 'He said to his companion: Do not grieve; indeed Allah is with us.',
+        arabic: 'إِلَّا تَنْصُرُوهُ فَقَدْ نَصَرَهُ اللَّهُ إِذْ أَخْرَجَهُ الَّذِينَ كَفَرُوا ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ۖ فَأَنْزَلَ اللَّهُ سَكِينَتَهُ عَلَيْهِ وَأَيَّدَهُ بِجُنُودٍ لَمْ تَرَوْهَا وَجَعَلَ كَلِمَةَ الَّذِينَ كَفَرُوا السُّفْلَىٰ ۗ وَكَلِمَةُ اللَّهِ هِيَ الْعُلْيَا ۗ وَاللَّهُ عَزِيزٌ حَكِيمٌ',
+        translation: 'If you do not help him, Allah has already helped him, when those who disbelieved drove him out as one of two, when they were both in the cave and he said to his companion: Do not grieve, indeed Allah is with us. Then Allah sent down His tranquillity upon him, supported him with forces you did not see, and made the word of those who disbelieved the lowest, while the word of Allah is the highest. Allah is Almighty, All-Wise.',
         context: 'Revealed about the night the Prophet and Abu Bakr hid in the Cave of Thawr during the Hijra. The Quraysh search party stood at the cave entrance but Allah caused them to turn away, affirming divine protection.'
       },
       {
         reference: '9:128',
-        arabic: 'لَقَدْ جَاءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ',
-        translation: 'There has certainly come to you a Messenger from among yourselves. Grievous to him is what you suffer; he is concerned over you and to the believers is kind and merciful.',
+        arabic: 'لَقَدْ جَاءَكُمْ رَسُولٌ مِنْ أَنْفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُمْ بِالْمُؤْمِنِينَ رَءُوفٌ رَحِيمٌ',
+        translation: 'There has certainly come to you a Messenger from among yourselves. Your suffering weighs heavily on him, he is deeply concerned for you, and towards the believers he is kind and merciful.',
         context: 'One of the final verses revealed to the Prophet, describing his compassion for his community. These closing verses are believed to be the last received from Jibril before the revelation was completed.'
       }
     ],
@@ -389,8 +389,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '11:112',
-        arabic: 'فَاسْتَقِمْ كَمَا أُمِرْتَ وَمَن تَابَ مَعَكَ',
-        translation: 'So remain on a right course as you have been commanded, and whoever has turned back with you.',
+        arabic: 'فَاسْتَقِمْ كَمَا أُمِرْتَ وَمَنْ تَابَ مَعَكَ وَلَا تَطْغَوْا ۚ إِنَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ',
+        translation: 'So remain steadfast as you have been commanded, together with those who have turned back to Allah with you, and do not transgress. Indeed, He sees all that you do.',
         context: 'The Prophet said: "Hud and its sister surahs have made me old" and cited this verse specifically, because the command to remain steadfast exactly as commanded places an immense weight on the believer.'
       }
     ],
@@ -418,14 +418,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '12:3',
-        arabic: 'نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ',
-        translation: 'We relate to you the best of stories in what We have revealed to you of this Quran.',
+        arabic: 'نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ بِمَا أَوْحَيْنَا إِلَيْكَ هَٰذَا الْقُرْآنَ وَإِنْ كُنْتَ مِنْ قَبْلِهِ لَمِنَ الْغَافِلِينَ',
+        translation: 'We relate to you the best of accounts through what We have revealed to you of this Quran, although before it you were among those who were unaware of them.',
         context: 'This opening designation of Yusuf\'s story as "the best of stories" was itself revealed to encourage those undergoing trials, affirming that the Quran contains the finest example of divine consolation through narrative.'
       },
       {
         reference: '12:87',
-        arabic: 'وَلَا تَيْأَسُوا مِن رَّوْحِ اللَّهِ إِنَّهُ لَا يَيْأَسُ مِن رَّوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ',
-        translation: 'Do not despair of relief from Allah. Indeed, no one despairs of relief from Allah except the disbelieving people.',
+        arabic: 'يَا بَنِيَّ اذْهَبُوا فَتَحَسَّسُوا مِنْ يُوسُفَ وَأَخِيهِ وَلَا تَيْأَسُوا مِنْ رَوْحِ اللَّهِ ۖ إِنَّهُ لَا يَيْأَسُ مِنْ رَوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ',
+        translation: 'O my sons, go and seek news of Yusuf and his brother, and do not despair of relief from Allah. Indeed, none despairs of relief from Allah except the disbelieving people.',
         context: 'Ya\'qub\'s words to his sons as they searched for Yusuf and Benyamin in Egypt. This verse is one of the most frequently cited in Islamic pastoral counselling, forbidding despair as a form of disbelief.'
       }
     ],
@@ -453,14 +453,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '13:11',
-        arabic: 'إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ',
-        translation: 'Indeed, Allah will not change the condition of a people until they change what is in themselves.',
+        arabic: 'لَهُ مُعَقِّبَاتٌ مِنْ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِ يَحْفَظُونَهُ مِنْ أَمْرِ اللَّهِ ۗ إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنْفُسِهِمْ ۗ وَإِذَا أَرَادَ اللَّهُ بِقَوْمٍ سُوءًا فَلَا مَرَدَّ لَهُ ۚ وَمَا لَهُمْ مِنْ دُونِهِ مِنْ وَالٍ',
+        translation: 'Each person has angels in succession, before and behind, who guard him by the command of Allah. Indeed, Allah does not change the condition of a people until they change what is within themselves. And when Allah wills harm for a people, nothing can turn it back, nor have they any protector besides Him.',
         context: 'One of the most cited Quranic principles in Islamic social thought. This verse was revealed to establish that divine favour and divine wrath are both connected to the spiritual and moral condition a community cultivates in itself.'
       },
       {
         reference: '13:28',
-        arabic: 'أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ',
-        translation: 'Verily, in the remembrance of Allah do hearts find rest.',
+        arabic: 'الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُمْ بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ',
+        translation: 'Those who believe and whose hearts find rest in the remembrance of Allah. Truly, it is in the remembrance of Allah that hearts find rest.',
         context: 'This verse is the Quran\'s most direct statement on the spiritual psychology of tranquillity. It was revealed as a response to the question of what brings peace to the human heart.'
       }
     ]
@@ -487,8 +487,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '14:7',
-        arabic: 'وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ',
-        translation: 'And when your Lord proclaimed: If you are grateful, I will surely increase you in favour.',
+        arabic: 'وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِنْ كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ',
+        translation: 'And when your Lord proclaimed: If you are grateful, I will surely give you more; but if you are ungrateful, then indeed My punishment is severe.',
         context: 'This verse, from Musa\'s address to the Israelites, establishes gratitude as the mechanism for divine increase. It is one of the foundational Quranic statements on the relationship between shukr (gratitude) and divine abundance.'
       }
     ]
@@ -543,14 +543,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '16:90',
-        arabic: 'إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ وَإِيتَاءِ ذِي الْقُرْبَىٰ',
-        translation: 'Indeed, Allah orders justice and good conduct and giving to relatives and forbids immorality and bad conduct and oppression.',
+        arabic: '۞ إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ وَإِيتَاءِ ذِي الْقُرْبَىٰ وَيَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ وَالْبَغْيِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ',
+        translation: 'Indeed, Allah commands justice, excellence in conduct and giving to relatives, and He forbids indecency, wrongdoing and oppression. He admonishes you so that you may take heed.',
         context: 'Umar ibn al-Khattab said that when this verse was revealed, the Prophet recited it to him and it caused him to enter Islam. It remains the most comprehensive single verse on Islamic ethics and is recited in Friday sermons worldwide.'
       },
       {
         reference: '16:68',
-        arabic: 'وَأَوْحَىٰ رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا',
-        translation: 'And your Lord inspired to the bee: Take for yourself among the mountains houses, and among the trees and in that which they construct.',
+        arabic: 'وَأَوْحَىٰ رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا وَمِنَ الشَّجَرِ وَمِمَّا يَعْرِشُونَ',
+        translation: 'And your Lord inspired the bee: Make your homes in the mountains, in the trees and in the structures that people build.',
         context: 'The divine inspiration to the bee is highlighted as evidence of Allah\'s intricate wisdom in creation. The Arabic word for "inspire" (awha) here is the same root used for prophetic revelation, emphasising the divine origin of all instinctive wisdom in creation.'
       }
     ]
@@ -577,14 +577,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '17:1',
-        arabic: 'سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى',
-        translation: 'Exalted is He who took His Servant by night from the Masjid al-Haram to the Masjid al-Aqsa.',
+        arabic: 'سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا ۚ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ',
+        translation: 'Glory be to Him who took His servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa, whose surroundings We have blessed, to show him some of Our signs. Indeed, He is the All-Hearing, the All-Seeing.',
         context: 'The verse describing the Isra opens with "Subhan" (Exalted be He), an expression of glorification used when something extraordinary and seemingly impossible is being described, affirming this was a physical miracle beyond natural law.'
       },
       {
         reference: '17:23',
-        arabic: 'وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا',
-        translation: 'And your Lord has decreed that you not worship except Him, and to parents, good treatment.',
+        arabic: '۞ وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ۚ إِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلَاهُمَا فَلَا تَقُلْ لَهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُلْ لَهُمَا قَوْلًا كَرِيمًا',
+        translation: 'Your Lord has decreed that you worship none but Him, and that you treat your parents with excellence. If one or both of them reach old age in your care, do not say to them so much as a word of annoyance and do not scold them, but speak to them with noble words.',
         context: 'The placement of kindness to parents immediately after the command to worship Allah alone was deliberate, as the Quran repeatedly links the two obligations to show their primacy in the believer\'s moral life.'
       }
     ],
@@ -618,8 +618,8 @@ export const SURAHS: SurahData[] = [
       },
       {
         reference: '18:109',
-        arabic: 'قُل لَّوْ كَانَ الْبَحْرُ مِدَادًا لِّكَلِمَاتِ رَبِّي لَنَفِدَ الْبَحْرُ قَبْلَ أَن تَنفَدَ كَلِمَاتُ رَبِّي',
-        translation: 'Say: If the sea were ink for the words of my Lord, the sea would be exhausted before the words of my Lord were exhausted.',
+        arabic: 'قُلْ لَوْ كَانَ الْبَحْرُ مِدَادًا لِكَلِمَاتِ رَبِّي لَنَفِدَ الْبَحْرُ قَبْلَ أَنْ تَنْفَدَ كَلِمَاتُ رَبِّي وَلَوْ جِئْنَا بِمِثْلِهِ مَدَدًا',
+        translation: 'Say: If the sea were ink for writing the words of my Lord, the sea would run dry before the words of my Lord came to an end, even if We brought another like it to replenish it.',
         context: 'This verse provides a powerful image of the inexhaustible divine knowledge and was revealed in response to Jewish rabbis who questioned whether the Quran truly encompassed all divine wisdom.'
       }
     ],
@@ -738,8 +738,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '22:39-40',
-        arabic: 'أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُم ظُلِمُوا وَإِنَّ اللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ',
-        translation: 'Permission to fight has been given to those who are being fought, because they were wronged. And indeed, Allah is competent to give them victory.',
+        arabic: 'أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا ۚ وَإِنَّ اللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ ۝ الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ بِغَيْرِ حَقٍّ إِلَّا أَنْ يَقُولُوا رَبُّنَا اللَّهُ ۗ وَلَوْلَا دَفْعُ اللَّهِ النَّاسَ بَعْضَهُمْ بِبَعْضٍ لَهُدِّمَتْ صَوَامِعُ وَبِيَعٌ وَصَلَوَاتٌ وَمَسَاجِدُ يُذْكَرُ فِيهَا اسْمُ اللَّهِ كَثِيرًا ۗ وَلَيَنْصُرَنَّ اللَّهُ مَنْ يَنْصُرُهُ ۗ إِنَّ اللَّهَ لَقَوِيٌّ عَزِيزٌ',
+        translation: 'Permission to fight is given to those against whom war is being waged, because they have been wronged, and Allah is fully able to give them victory. They are those who were driven out of their homes unjustly, only for saying: Our Lord is Allah. Had Allah not repelled some people by means of others, then monasteries, churches, synagogues and mosques, in which the name of Allah is much mentioned, would surely have been destroyed. Allah will certainly help those who help His cause. Indeed, Allah is All-Strong, Almighty.',
         context: 'The first verses of the Quran permitting warfare, revealed after years of the Muslims enduring persecution without retaliation. This verse establishes that fighting is permitted only in response to aggression.'
       }
     ]
@@ -794,8 +794,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '24:35',
-        arabic: 'اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ',
-        translation: 'Allah is the Light of the heavens and the earth. The example of His light is like a niche within which is a lamp.',
+        arabic: '۞ اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ۚ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ ۖ الْمِصْبَاحُ فِي زُجَاجَةٍ ۖ الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَيْتُونَةٍ لَا شَرْقِيَّةٍ وَلَا غَرْبِيَّةٍ يَكَادُ زَيْتُهَا يُضِيءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ ۚ نُورٌ عَلَىٰ نُورٍ ۗ يَهْدِي اللَّهُ لِنُورِهِ مَنْ يَشَاءُ ۚ وَيَضْرِبُ اللَّهُ الْأَمْثَالَ لِلنَّاسِ ۗ وَاللَّهُ بِكُلِّ شَيْءٍ عَلِيمٌ',
+        translation: 'Allah is the Light of the heavens and the earth. The likeness of His light is that of a niche in which there is a lamp; the lamp is within a glass, and the glass is like a brilliant star. It is lit from a blessed olive tree, neither of the east nor of the west, whose oil would almost give light even if no fire touched it. Light upon light. Allah guides to His light whom He wills. Allah sets forth parables for mankind, and Allah has knowledge of all things.',
         context: 'Ayat an-Nur (the Verse of Light) is one of the most celebrated verses in the Quran and the subject of extensive mystical and theological commentary. It describes divine guidance as a multilayered, self-sustaining light that illuminates the cosmos.'
       }
     ]
@@ -822,8 +822,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '25:63',
-        arabic: 'وَعِبَادُ الرَّحْمَٰنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا',
-        translation: 'And the servants of the Most Merciful are those who walk upon the earth easily (in humility).',
+        arabic: 'وَعِبَادُ الرَّحْمَٰنِ الَّذِينَ يَمْشُونَ عَلَى الْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ الْجَاهِلُونَ قَالُوا سَلَامًا',
+        translation: 'The servants of the Most Merciful are those who walk upon the earth with humility, and when the ignorant address them harshly, they reply with words of peace.',
         context: 'The beginning of the famous description of "Ibad al-Rahman" (servants of the Most Merciful) spanning verses 63-77. This passage is one of the most beloved in the Quran, providing a complete ethical and spiritual portrait of the ideal Muslim.'
       }
     ]
@@ -906,8 +906,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '28:5',
-        arabic: 'وَنُرِيدُ أَن نَّمُنَّ عَلَى الَّذِينَ اسْتُضْعِفُوا فِي الْأَرْضِ',
-        translation: 'And We wanted to confer favour upon those who were oppressed in the land and make them leaders and make them inheritors.',
+        arabic: 'وَنُرِيدُ أَنْ نَمُنَّ عَلَى الَّذِينَ اسْتُضْعِفُوا فِي الْأَرْضِ وَنَجْعَلَهُمْ أَئِمَّةً وَنَجْعَلَهُمُ الْوَارِثِينَ',
+        translation: 'And We willed to show favour to those who were oppressed in the land, to make them leaders and to make them the inheritors.',
         context: 'Revealed at the height of Israelite oppression under Pharaoh. This verse is frequently applied to the condition of persecuted Muslim minorities as a divine promise that the oppressed will ultimately prevail.'
       }
     ]
@@ -934,14 +934,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '29:2-3',
-        arabic: 'أَحَسِبَ النَّاسُ أَن يُتْرَكُوا أَن يَقُولُوا آمَنَّا وَهُمْ لَا يُفْتَنُونَ',
-        translation: 'Do the people think that they will be left to say: We believe, and they will not be tried? But We have certainly tried those before them.',
+        arabic: 'أَحَسِبَ النَّاسُ أَنْ يُتْرَكُوا أَنْ يَقُولُوا آمَنَّا وَهُمْ لَا يُفْتَنُونَ ۝ وَلَقَدْ فَتَنَّا الَّذِينَ مِنْ قَبْلِهِمْ ۖ فَلَيَعْلَمَنَّ اللَّهُ الَّذِينَ صَدَقُوا وَلَيَعْلَمَنَّ الْكَاذِبِينَ',
+        translation: 'Do people think that they will be left alone because they say: We believe, and that they will not be tested? We certainly tested those before them, and Allah will surely make known those who are truthful and will surely make known those who are lying.',
         context: 'These opening verses were revealed to prepare the early Muslims for the reality that declaring faith would bring tests. They remain one of the most comforting passages for believers in tribulation throughout history.'
       },
       {
         reference: '29:45',
-        arabic: 'اتْلُ مَا أُوحِيَ إِلَيْكَ مِنَ الْكِتَابِ وَأَقِمِ الصَّلَاةَ إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ',
-        translation: 'Recite what has been revealed to you of the Book and establish prayer. Indeed, prayer prohibits immorality and wrongdoing.',
+        arabic: 'اتْلُ مَا أُوحِيَ إِلَيْكَ مِنَ الْكِتَابِ وَأَقِمِ الصَّلَاةَ ۖ إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ ۗ وَلَذِكْرُ اللَّهِ أَكْبَرُ ۗ وَاللَّهُ يَعْلَمُ مَا تَصْنَعُونَ',
+        translation: 'Recite what has been revealed to you of the Book, and establish the prayer. Indeed, prayer restrains from indecency and wrongdoing, and the remembrance of Allah is greater still. And Allah knows what you do.',
         context: 'This verse establishes the transformative function of prayer (salah) in Muslim life. It was revealed to encourage the Muslim community to maintain their prayer even under persecution, as it would serve as their greatest protection against moral corruption.'
       }
     ]
@@ -968,14 +968,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '30:21',
-        arabic: 'وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً',
-        translation: 'And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy.',
+        arabic: 'وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ',
+        translation: 'Among His signs is that He created for you spouses from among yourselves so that you may find tranquillity in them, and He placed between you love and mercy. Indeed, in that are signs for people who reflect.',
         context: 'One of the most frequently cited Quranic verses about marriage, used in Islamic wedding ceremonies. This verse presents the marital relationship as a divine sign and establishes its foundation as tranquillity, affection, and mercy.'
       },
       {
         reference: '30:30',
-        arabic: 'فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا',
-        translation: 'So direct your face toward the religion, inclining to truth. The natural inclination (fitra) of Allah upon which He has created all people.',
+        arabic: 'فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ۚ ذَٰلِكَ الدِّينُ الْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ',
+        translation: 'So set your face towards the religion, inclining to the truth. Hold to the natural disposition upon which Allah created mankind. There is to be no altering of the creation of Allah. That is the upright religion, but most people do not know.',
         context: 'The verse on fitra (the innate human disposition toward monotheism). The Prophet said: "Every child is born in a state of fitra, then his parents make him a Jew, Christian, or Magian." This verse is the Quranic foundation for the concept of fitra.'
       }
     ]
@@ -1000,20 +1000,20 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '31:13',
-        arabic: 'يَٰبُنَيَّ لَا تُشْرِكْ بِٱللَّهِ ۖ إِنَّ ٱلشِّرْكَ لَظُلْمٌ عَظِيمٌ',
-        translation: 'O my son, do not associate anything with Allah. Indeed, association [with Him] is great injustice.',
+        arabic: 'وَإِذْ قَالَ لُقْمَانُ لِابْنِهِ وَهُوَ يَعِظُهُ يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ',
+        translation: 'And when Luqman said to his son, while advising him: O my dear son, do not associate anything with Allah. Indeed, associating others with Him is a tremendous wrong.',
         context: 'The opening counsel of Luqman to his son, identifying shirk as the gravest of wrongs because it places created beings on the level of the Creator.'
       },
       {
         reference: '31:16',
-        arabic: 'يَٰبُنَيَّ إِنَّهَآ إِن تَكُ مِثْقَالَ حَبَّةٍ مِّنْ خَرْدَلٍ فَتَكُن فِى صَخْرَةٍ أَوْ فِى ٱلسَّمَٰوَٰتِ أَوْ فِى ٱلْأَرْضِ يَأْتِ بِهَا ٱللَّهُ',
-        translation: 'O my son, if it should be the weight of a mustard seed and it should be within a rock or in the heavens or in the earth, Allah will bring it forth.',
+        arabic: 'يَا بُنَيَّ إِنَّهَا إِنْ تَكُ مِثْقَالَ حَبَّةٍ مِنْ خَرْدَلٍ فَتَكُنْ فِي صَخْرَةٍ أَوْ فِي السَّمَاوَاتِ أَوْ فِي الْأَرْضِ يَأْتِ بِهَا اللَّهُ ۚ إِنَّ اللَّهَ لَطِيفٌ خَبِيرٌ',
+        translation: 'O my dear son, even if a deed were the weight of a mustard seed, and it lay inside a rock or anywhere in the heavens or in the earth, Allah would bring it forth. Indeed, Allah is Most Subtle, All-Aware.',
         context: 'A vivid affirmation of divine omniscience: no deed, however minute or hidden, escapes Allah\'s knowledge and reckoning.'
       },
       {
         reference: '31:34',
-        arabic: 'إِنَّ ٱللَّهَ عِندَهُۥ عِلْمُ ٱلسَّاعَةِ وَيُنَزِّلُ ٱلْغَيْثَ وَيَعْلَمُ مَا فِى ٱلْأَرْحَامِ',
-        translation: 'Indeed, Allah, with Him is knowledge of the Hour, and He sends down the rain, and He knows what is in the wombs.',
+        arabic: 'إِنَّ اللَّهَ عِنْدَهُ عِلْمُ السَّاعَةِ وَيُنَزِّلُ الْغَيْثَ وَيَعْلَمُ مَا فِي الْأَرْحَامِ ۖ وَمَا تَدْرِي نَفْسٌ مَاذَا تَكْسِبُ غَدًا ۖ وَمَا تَدْرِي نَفْسٌ بِأَيِّ أَرْضٍ تَمُوتُ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ',
+        translation: 'Indeed, with Allah alone is knowledge of the Hour. He sends down the rain and knows what is in the wombs. No soul knows what it will earn tomorrow, and no soul knows in what land it will die. Indeed, Allah is All-Knowing, All-Aware.',
         context: 'The five matters known only to Allah (al-mafatih al-ghayb), often cited in Islamic theology as definitive boundaries of divine exclusive knowledge.'
       }
     ]
@@ -1038,14 +1038,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '32:4',
-        arabic: 'ٱللَّهُ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا فِى سِتَّةِ أَيَّامٍ ثُمَّ ٱسْتَوَىٰ عَلَى ٱلْعَرْشِ',
-        translation: 'Allah is He who created the heavens and the earth and whatever is between them in six days; then He established Himself above the Throne.',
+        arabic: 'اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَمَا بَيْنَهُمَا فِي سِتَّةِ أَيَّامٍ ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ ۖ مَا لَكُمْ مِنْ دُونِهِ مِنْ وَلِيٍّ وَلَا شَفِيعٍ ۚ أَفَلَا تَتَذَكَّرُونَ',
+        translation: 'It is Allah who created the heavens and the earth and all that is between them in six days, and then rose over the Throne. Apart from Him you have no protector and no intercessor. Will you not then take heed?',
         context: 'Establishes divine sovereignty over creation as the foundation for the surah\'s argument that the same God can raise the dead and author the Quran.'
       },
       {
         reference: '32:16',
-        arabic: 'تَتَجَافَىٰ جُنُوبُهُمْ عَنِ ٱلْمَضَاجِعِ يَدْعُونَ رَبَّهُمْ خَوْفًا وَطَمَعًا',
-        translation: 'Their sides part from their beds; they supplicate their Lord in fear and hope.',
+        arabic: 'تَتَجَافَىٰ جُنُوبُهُمْ عَنِ الْمَضَاجِعِ يَدْعُونَ رَبَّهُمْ خَوْفًا وَطَمَعًا وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ',
+        translation: 'Their sides forsake their beds as they call upon their Lord in fear and in hope, and they spend from what We have provided for them.',
         context: 'A celebrated description of those who pray tahajjud, forsaking sleep to stand before Allah, cited by scholars as the Quranic basis for the virtue of night prayer.'
       }
     ],
@@ -1071,8 +1071,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '33:21',
-        arabic: 'لَّقَدْ كَانَ لَكُمْ فِى رَسُولِ ٱللَّهِ أُسْوَةٌ حَسَنَةٌ',
-        translation: 'There has certainly been for you in the Messenger of Allah an excellent pattern of conduct.',
+        arabic: 'لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِمَنْ كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا',
+        translation: 'There is certainly for you in the Messenger of Allah an excellent example, for whoever places hope in Allah and the Last Day and remembers Allah often.',
         context: 'The foundational verse establishing the Prophet\'s Sunnah as the normative model for Muslim life, and the primary proof-text for following his example in all affairs.'
       },
       {
@@ -1083,8 +1083,8 @@ export const SURAHS: SurahData[] = [
       },
       {
         reference: '33:72',
-        arabic: 'إِنَّا عَرَضْنَا ٱلْأَمَانَةَ عَلَى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱلْجِبَالِ فَأَبَيْنَ أَن يَحْمِلْنَهَا',
-        translation: 'Indeed, We offered the trust to the heavens and the earth and the mountains, but they declined to bear it and feared it; but the human being undertook to bear it.',
+        arabic: 'إِنَّا عَرَضْنَا الْأَمَانَةَ عَلَى السَّمَاوَاتِ وَالْأَرْضِ وَالْجِبَالِ فَأَبَيْنَ أَنْ يَحْمِلْنَهَا وَأَشْفَقْنَ مِنْهَا وَحَمَلَهَا الْإِنْسَانُ ۖ إِنَّهُ كَانَ ظَلُومًا جَهُولًا',
+        translation: 'Indeed, We offered the Trust to the heavens, the earth and the mountains, but they declined to bear it and were fearful of it, and man took it on. Indeed, he has been most unjust and most ignorant.',
         context: 'A profound verse on the human capacity for moral responsibility and accountability, widely discussed by exegetes regarding the nature of the divine trust.'
       }
     ]
@@ -1109,14 +1109,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '34:3',
-        arabic: 'لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِى ٱلسَّمَٰوَٰتِ وَلَا فِى ٱلْأَرْضِ',
-        translation: 'Not absent from Him is an atom\'s weight within the heavens or within the earth.',
+        arabic: 'وَقَالَ الَّذِينَ كَفَرُوا لَا تَأْتِينَا السَّاعَةُ ۖ قُلْ بَلَىٰ وَرَبِّي لَتَأْتِيَنَّكُمْ عَالِمِ الْغَيْبِ ۖ لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِي السَّمَاوَاتِ وَلَا فِي الْأَرْضِ وَلَا أَصْغَرُ مِنْ ذَٰلِكَ وَلَا أَكْبَرُ إِلَّا فِي كِتَابٍ مُبِينٍ',
+        translation: 'Those who disbelieve say: The Hour will never come to us. Say: Yes indeed, by my Lord, it will certainly come to you. He is the Knower of the unseen. Not the weight of an atom in the heavens or in the earth escapes Him, nor anything smaller or greater than that, but it is in a clear Record.',
         context: 'A declaration of absolute divine omniscience used here to refute those who denied that Allah would bother to resurrect and account for individuals.'
       },
       {
         reference: '34:15',
-        arabic: 'لَقَدْ كَانَ لِسَبَإٍ فِى مَسْكَنِهِمْ ءَايَةٌ ۖ جَنَّتَانِ عَن يَمِينٍ وَشِمَالٍ',
-        translation: 'There was for [the tribe of] Sheba in their dwelling place a sign: two gardens on the right and on the left.',
+        arabic: 'لَقَدْ كَانَ لِسَبَإٍ فِي مَسْكَنِهِمْ آيَةٌ ۖ جَنَّتَانِ عَنْ يَمِينٍ وَشِمَالٍ ۖ كُلُوا مِنْ رِزْقِ رَبِّكُمْ وَاشْكُرُوا لَهُ ۚ بَلْدَةٌ طَيِّبَةٌ وَرَبٌّ غَفُورٌ',
+        translation: 'There was certainly a sign for Saba in their dwelling place: two gardens, on the right and on the left. Eat from the provision of your Lord and give thanks to Him: a good land, and a Most Forgiving Lord.',
         context: 'The opening of the story of Saba\', illustrating how divine blessing can be squandered through ingratitude and how civilisations fall when they turn away from Allah.'
       }
     ]
@@ -1141,14 +1141,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '35:1',
-        arabic: 'ٱلْحَمْدُ لِلَّهِ فَاطِرِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ جَاعِلِ ٱلْمَلَٰٓئِكَةِ رُسُلًا',
-        translation: 'All praise is due to Allah, Creator of the heavens and the earth, who made the angels messengers having wings, two or three or four.',
+        arabic: 'الْحَمْدُ لِلَّهِ فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ جَاعِلِ الْمَلَائِكَةِ رُسُلًا أُولِي أَجْنِحَةٍ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ ۚ يَزِيدُ فِي الْخَلْقِ مَا يَشَاءُ ۚ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ',
+        translation: 'All praise is for Allah, Originator of the heavens and the earth, who made the angels messengers with wings, two, three or four. He adds to creation whatever He wills. Indeed, Allah has power over all things.',
         context: 'The surah\'s magnificent opening establishes divine majesty through the twin affirmations of creative power and appointment of angelic intermediaries.'
       },
       {
         reference: '35:28',
-        arabic: 'إِنَّمَا يَخْشَى ٱللَّهَ مِنْ عِبَادِهِ ٱلْعُلَمَٰٓؤُا۟',
-        translation: 'Only those fear Allah, from among His servants, who have knowledge.',
+        arabic: 'وَمِنَ النَّاسِ وَالدَّوَابِّ وَالْأَنْعَامِ مُخْتَلِفٌ أَلْوَانُهُ كَذَٰلِكَ ۗ إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ ۗ إِنَّ اللَّهَ عَزِيزٌ غَفُورٌ',
+        translation: 'And among people, moving creatures and cattle there are likewise various colours. Only those of His servants who have knowledge truly fear Allah. Indeed, Allah is Almighty, Most Forgiving.',
         context: 'A celebrated verse affirming that true knowledge of Allah\'s attributes necessarily produces reverent awe; frequently cited as the Quranic basis for the elevated station of scholars.'
       }
     ]
@@ -1206,8 +1206,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '37:102',
-        arabic: 'قَالَ يَٰٓأَبَتِ ٱفْعَلْ مَا تُؤْمَرُ ۖ سَتَجِدُنِىٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّٰبِرِينَ',
-        translation: 'He said, "O my father, do what you are commanded. You will find me, if Allah wills, of the steadfast."',
+        arabic: 'فَلَمَّا بَلَغَ مَعَهُ السَّعْيَ قَالَ يَا بُنَيَّ إِنِّي أَرَىٰ فِي الْمَنَامِ أَنِّي أَذْبَحُكَ فَانْظُرْ مَاذَا تَرَىٰ ۚ قَالَ يَا أَبَتِ افْعَلْ مَا تُؤْمَرُ ۖ سَتَجِدُنِي إِنْ شَاءَ اللَّهُ مِنَ الصَّابِرِينَ',
+        translation: 'When the boy was old enough to work alongside him, he said: O my dear son, I have seen in a dream that I am sacrificing you, so consider what you think. He said: O my dear father, do as you are commanded. You will find me, if Allah wills, among those who are patient.',
         context: 'Ismail\'s sublime response to his father Ibrahim when informed of the divine command to sacrifice him, a model of voluntary submission celebrated as the spirit of Eid al-Adha.'
       },
       {
@@ -1270,14 +1270,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '39:53',
-        arabic: 'قُلْ يَٰعِبَادِىَ ٱلَّذِينَ أَسْرَفُوا۟ عَلَىٰٓ أَنفُسِهِمْ لَا تَقْنَطُوا۟ مِن رَّحْمَةِ ٱللَّهِ ۚ إِنَّ ٱللَّهَ يَغْفِرُ ٱلذُّنُوبَ جَمِيعًا',
-        translation: 'Say, "O My servants who have transgressed against themselves, do not despair of the mercy of Allah. Indeed, Allah forgives all sins."',
+        arabic: '۞ قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ۚ إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ',
+        translation: 'Say: O My servants who have transgressed against themselves, do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Truly, He is the Most Forgiving, the Most Merciful.',
         context: 'Considered by many scholars the most hopeful verse in the Quran. It is an unconditional address to those who have sinned excessively, opening the door of tawbah without condition other than turning to Allah.'
       },
       {
         reference: '39:9',
-        arabic: 'أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًا وَقَآئِمًا يَحْذَرُ ٱلْءَاخِرَةَ وَيَرْجُوا۟ رَحْمَةَ رَبِّهِۦ',
-        translation: 'Is one who is devoutly obedient during periods of the night, prostrating and standing [in prayer], fearing the Hereafter and hoping for the mercy of his Lord [like one who does not]?',
+        arabic: 'أَمَّنْ هُوَ قَانِتٌ آنَاءَ اللَّيْلِ سَاجِدًا وَقَائِمًا يَحْذَرُ الْآخِرَةَ وَيَرْجُو رَحْمَةَ رَبِّهِ ۗ قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُولُو الْأَلْبَابِ',
+        translation: 'Is one who worships devoutly during the hours of the night, prostrating and standing, wary of the Hereafter and hoping for the mercy of his Lord, like one who does not? Say: Are those who know equal to those who do not know? Only people of understanding take heed.',
         context: 'A rhetorical question contrasting the one who worships sincerely with the heedless, concluding with the famous rhetorical question: "Are those who know equal to those who do not know?"'
       }
     ]
@@ -1302,14 +1302,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '40:44',
-        arabic: 'وَأُفَوِّضُ أَمْرِىٓ إِلَى ٱللَّهِ ۚ إِنَّ ٱللَّهَ بَصِيرٌۢ بِٱلْعِبَادِ',
-        translation: 'And I entrust my affair to Allah. Indeed, Allah is Seeing of [His] servants.',
+        arabic: 'فَسَتَذْكُرُونَ مَا أَقُولُ لَكُمْ ۚ وَأُفَوِّضُ أَمْرِي إِلَى اللَّهِ ۚ إِنَّ اللَّهَ بَصِيرٌ بِالْعِبَادِ',
+        translation: 'You will remember what I am telling you, and I entrust my affair to Allah. Indeed, Allah sees His servants.',
         context: 'The climactic statement of the believing man of Pharaoh\'s household, embodying the virtue of tawakkul (complete reliance on Allah) in the face of mortal threat.'
       },
       {
         reference: '40:60',
-        arabic: 'وَقَالَ رَبُّكُمُ ٱدْعُونِىٓ أَسْتَجِبْ لَكُمْ',
-        translation: 'And your Lord says, "Call upon Me; I will respond to you."',
+        arabic: 'وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ ۚ إِنَّ الَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِي سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ',
+        translation: 'Your Lord has said: Call upon Me and I will answer you. Indeed, those who are too proud to worship Me will enter Hell, humiliated.',
         context: 'A direct divine command to supplicate, paired with a promise of response. Scholars cite this as the foundational Quranic proof for the obligation and virtue of du\'a.'
       }
     ]
@@ -1334,14 +1334,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '41:30',
-        arabic: 'إِنَّ ٱلَّذِينَ قَالُوا۟ رَبُّنَا ٱللَّهُ ثُمَّ ٱسْتَقَٰمُوا۟ تَتَنَزَّلُ عَلَيْهِمُ ٱلْمَلَٰٓئِكَةُ',
-        translation: 'Indeed, those who have said, "Our Lord is Allah," and then remained steadfast, the angels will descend upon them.',
+        arabic: 'إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا تَتَنَزَّلُ عَلَيْهِمُ الْمَلَائِكَةُ أَلَّا تَخَافُوا وَلَا تَحْزَنُوا وَأَبْشِرُوا بِالْجَنَّةِ الَّتِي كُنْتُمْ تُوعَدُونَ',
+        translation: 'Indeed, those who say: Our Lord is Allah, and then remain steadfast, the angels descend upon them, saying: Do not fear and do not grieve, but rejoice in the good news of the Paradise that you were promised.',
         context: 'A celebrated verse on istiqamah (steadfastness) and the angelic assurance given to those who combine belief with consistent practice, promising them tranquillity in this life and the next.'
       },
       {
         reference: '41:53',
-        arabic: 'سَنُرِيهِمْ ءَايَٰتِنَا فِى ٱلْءَافَاقِ وَفِىٓ أَنفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ ٱلْحَقُّ',
-        translation: 'We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth.',
+        arabic: 'سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنْفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ ۗ أَوَلَمْ يَكْفِ بِرَبِّكَ أَنَّهُ عَلَىٰ كُلِّ شَيْءٍ شَهِيدٌ',
+        translation: 'We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth. Is it not enough that your Lord is a Witness over all things?',
         context: 'A forward-looking verse promising that the external universe and the human interior will both yield ever-clearer evidence of divine truth, often cited in the context of scientific inquiry and self-reflection.'
       }
     ]
@@ -1366,14 +1366,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '42:11',
-        arabic: 'لَيْسَ كَمِثْلِهِۦ شَىْءٌ ۖ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ',
-        translation: 'There is nothing like Him, and He is the Hearing, the Seeing.',
+        arabic: 'فَاطِرُ السَّمَاوَاتِ وَالْأَرْضِ ۚ جَعَلَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا وَمِنَ الْأَنْعَامِ أَزْوَاجًا ۖ يَذْرَؤُكُمْ فِيهِ ۚ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ',
+        translation: 'He is the Originator of the heavens and the earth. He made for you mates from among yourselves, and mates among the cattle, multiplying you in this way. There is nothing like Him, and He is the All-Hearing, the All-Seeing.',
         context: 'The foundational verse of Islamic theology on divine transcendence (tanzih), establishing that nothing in creation resembles Allah while affirming His attributes of hearing and sight.'
       },
       {
         reference: '42:51',
-        arabic: 'وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ ٱللَّهُ إِلَّا وَحْيًا أَوْ مِن وَرَآئِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًا',
-        translation: 'And it is not for any human being that Allah should speak to him except by revelation or from behind a partition or that He sends a messenger to reveal, by His permission, what He wills.',
+        arabic: '۞ وَمَا كَانَ لِبَشَرٍ أَنْ يُكَلِّمَهُ اللَّهُ إِلَّا وَحْيًا أَوْ مِنْ وَرَاءِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًا فَيُوحِيَ بِإِذْنِهِ مَا يَشَاءُ ۚ إِنَّهُ عَلِيٌّ حَكِيمٌ',
+        translation: 'It is not for any human being that Allah should speak to him except by revelation, or from behind a veil, or by sending a messenger who reveals, by His permission, what He wills. Indeed, He is Most High, All-Wise.',
         context: 'A key verse defining the three modes of divine communication with human prophets: direct inspiration, speech from behind a veil (as with Musa), and angelic revelation.'
       }
     ]
@@ -1404,8 +1404,8 @@ export const SURAHS: SurahData[] = [
       },
       {
         reference: '43:61',
-        arabic: 'وَإِنَّهُۥ لَعِلْمٌ لِّلسَّاعَةِ',
-        translation: 'And indeed, he [\'Isa] is knowledge of the Hour.',
+        arabic: 'وَإِنَّهُ لَعِلْمٌ لِلسَّاعَةِ فَلَا تَمْتَرُنَّ بِهَا وَاتَّبِعُونِ ۚ هَٰذَا صِرَاطٌ مُسْتَقِيمٌ',
+        translation: 'And indeed, he (Isa) is a sign of the Hour, so have no doubt about it, and follow Me. This is a straight path.',
         context: 'A reference to \'Isa\'s descent before the Day of Judgement as a sign of its imminence, cited in traditions about the major signs of the Last Day.'
       }
     ]
@@ -1430,8 +1430,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '44:3',
-        arabic: 'إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةٍ مُّبَٰرَكَةٍ',
-        translation: 'Indeed, We sent it down during a blessed night.',
+        arabic: 'إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ ۚ إِنَّا كُنَّا مُنْذِرِينَ',
+        translation: 'Indeed, We sent it down on a blessed night. Indeed, We have always been giving warning.',
         context: 'Identifies the night of the Quran\'s revelation as blessed, connected by scholars to Laylat al-Qadr in Ramadan. A key verse in establishing the sanctity of Ramadan and its final ten nights.'
       },
       {
@@ -1462,14 +1462,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '45:12',
-        arabic: 'ٱللَّهُ ٱلَّذِى سَخَّرَ لَكُمُ ٱلْبَحْرَ لِتَجْرِىَ ٱلْفُلْكُ فِيهِ بِأَمْرِهِۦ',
-        translation: 'Allah is He who subjected the sea for you so that ships may sail through it by His command.',
+        arabic: '۞ اللَّهُ الَّذِي سَخَّرَ لَكُمُ الْبَحْرَ لِتَجْرِيَ الْفُلْكُ فِيهِ بِأَمْرِهِ وَلِتَبْتَغُوا مِنْ فَضْلِهِ وَلَعَلَّكُمْ تَشْكُرُونَ',
+        translation: 'It is Allah who has made the sea subject to you, so that ships may sail upon it by His command, so that you may seek of His bounty and so that you may be grateful.',
         context: 'Part of a series of verses on divine subjugation (taskhir) of natural forces for human benefit, framing human civilisation as a gift requiring gratitude rather than arrogance.'
       },
       {
         reference: '45:28',
-        arabic: 'وَتَرَىٰ كُلَّ أُمَّةٍ جَاثِيَةً',
-        translation: 'And you will see every nation crouching; every nation will be called to its record.',
+        arabic: 'وَتَرَىٰ كُلَّ أُمَّةٍ جَاثِيَةً ۚ كُلُّ أُمَّةٍ تُدْعَىٰ إِلَىٰ كِتَابِهَا الْيَوْمَ تُجْزَوْنَ مَا كُنْتُمْ تَعْمَلُونَ',
+        translation: 'And you will see every nation on its knees. Every nation will be summoned to its record: Today you will be recompensed for what you used to do.',
         context: 'The verse that gives the surah its name, depicting the universal humbling of all peoples before divine judgement.'
       }
     ]
@@ -1494,14 +1494,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '46:15',
-        arabic: 'وَوَصَّيْنَا ٱلْإِنسَٰنَ بِوَٰلِدَيْهِ إِحْسَٰنًا',
-        translation: 'And We have enjoined upon man, to his parents, good treatment.',
+        arabic: 'وَوَصَّيْنَا الْإِنْسَانَ بِوَالِدَيْهِ إِحْسَانًا ۖ حَمَلَتْهُ أُمُّهُ كُرْهًا وَوَضَعَتْهُ كُرْهًا ۖ وَحَمْلُهُ وَفِصَالُهُ ثَلَاثُونَ شَهْرًا ۚ حَتَّىٰ إِذَا بَلَغَ أَشُدَّهُ وَبَلَغَ أَرْبَعِينَ سَنَةً قَالَ رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَصْلِحْ لِي فِي ذُرِّيَّتِي ۖ إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ',
+        translation: 'We have enjoined upon man excellent treatment of his parents. His mother carried him with hardship and gave birth to him with hardship, and his bearing and weaning take thirty months. Then, when he reaches full strength and reaches forty years, he says: My Lord, enable me to be grateful for Your favour which You have bestowed upon me and upon my parents, and to do righteous deeds that please You, and make my offspring righteous for me. I have turned to You in repentance, and I am one of those who submit to You.',
         context: 'A comprehensive command of ihsan (excellent treatment) towards parents, connected here to the particular hardship of a mother\'s pregnancy and nursing, making the obligation especially weighty.'
       },
       {
         reference: '46:29',
-        arabic: 'وَإِذْ صَرَفْنَآ إِلَيْكَ نَفَرًا مِّنَ ٱلْجِنِّ يَسْتَمِعُونَ ٱلْقُرْءَانَ',
-        translation: 'And [mention] when We directed to you a few of the jinn, listening to the Quran.',
+        arabic: 'وَإِذْ صَرَفْنَا إِلَيْكَ نَفَرًا مِنَ الْجِنِّ يَسْتَمِعُونَ الْقُرْآنَ فَلَمَّا حَضَرُوهُ قَالُوا أَنْصِتُوا ۖ فَلَمَّا قُضِيَ وَلَّوْا إِلَىٰ قَوْمِهِمْ مُنْذِرِينَ',
+        translation: 'And when We directed towards you a group of the jinn to listen to the Quran, and when they were in its presence, they said: Listen in silence. When it was finished, they went back to their people to warn them.',
         context: 'Opens the famous passage on the jinn who heard the Quran and immediately embraced Islam, which is also the subject of Surah Al-Jinn (72).'
       }
     ]
@@ -1532,8 +1532,8 @@ export const SURAHS: SurahData[] = [
       },
       {
         reference: '47:15',
-        arabic: 'مَّثَلُ ٱلْجَنَّةِ ٱلَّتِى وُعِدَ ٱلْمُتَّقُونَ ۖ فِيهَا أَنْهَٰرٌ مِّن مَّآءٍ غَيْرِ ءَاسِنٍ',
-        translation: 'Is the description of Paradise promised to the righteous [that of a place] in which are rivers of water unaltered...',
+        arabic: 'مَثَلُ الْجَنَّةِ الَّتِي وُعِدَ الْمُتَّقُونَ ۖ فِيهَا أَنْهَارٌ مِنْ مَاءٍ غَيْرِ آسِنٍ وَأَنْهَارٌ مِنْ لَبَنٍ لَمْ يَتَغَيَّرْ طَعْمُهُ وَأَنْهَارٌ مِنْ خَمْرٍ لَذَّةٍ لِلشَّارِبِينَ وَأَنْهَارٌ مِنْ عَسَلٍ مُصَفًّى ۖ وَلَهُمْ فِيهَا مِنْ كُلِّ الثَّمَرَاتِ وَمَغْفِرَةٌ مِنْ رَبِّهِمْ ۖ كَمَنْ هُوَ خَالِدٌ فِي النَّارِ وَسُقُوا مَاءً حَمِيمًا فَقَطَّعَ أَمْعَاءَهُمْ',
+        translation: 'The description of the Paradise promised to the righteous is this: in it are rivers of water that never turns stale, rivers of milk whose taste never changes, rivers of wine that is a delight to those who drink it, and rivers of pure honey. In it they will have every kind of fruit, and forgiveness from their Lord. Can they be like those who abide for ever in the Fire and are given scalding water to drink that tears apart their insides?',
         context: 'Opens the celebrated description of Paradise\'s four rivers, water, milk, wine, and honey, contrasted with the boiling water given to the people of the Fire.'
       }
     ]
@@ -1564,8 +1564,8 @@ export const SURAHS: SurahData[] = [
       },
       {
         reference: '48:29',
-        arabic: 'مُّحَمَّدٌ رَّسُولُ ٱللَّهِ ۚ وَٱلَّذِينَ مَعَهُۥٓ أَشِدَّآءُ عَلَى ٱلْكُفَّارِ رُحَمَآءُ بَيْنَهُمْ',
-        translation: 'Muhammad is the Messenger of Allah; and those with him are firm against the disbelievers, merciful among themselves.',
+        arabic: 'مُحَمَّدٌ رَسُولُ اللَّهِ ۚ وَالَّذِينَ مَعَهُ أَشِدَّاءُ عَلَى الْكُفَّارِ رُحَمَاءُ بَيْنَهُمْ ۖ تَرَاهُمْ رُكَّعًا سُجَّدًا يَبْتَغُونَ فَضْلًا مِنَ اللَّهِ وَرِضْوَانًا ۖ سِيمَاهُمْ فِي وُجُوهِهِمْ مِنْ أَثَرِ السُّجُودِ ۚ ذَٰلِكَ مَثَلُهُمْ فِي التَّوْرَاةِ ۚ وَمَثَلُهُمْ فِي الْإِنْجِيلِ كَزَرْعٍ أَخْرَجَ شَطْأَهُ فَآزَرَهُ فَاسْتَغْلَظَ فَاسْتَوَىٰ عَلَىٰ سُوقِهِ يُعْجِبُ الزُّرَّاعَ لِيَغِيظَ بِهِمُ الْكُفَّارَ ۗ وَعَدَ اللَّهُ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ مِنْهُمْ مَغْفِرَةً وَأَجْرًا عَظِيمًا',
+        translation: 'Muhammad is the Messenger of Allah, and those with him are firm against the disbelievers and merciful among themselves. You see them bowing and prostrating, seeking bounty from Allah and His good pleasure. Their mark is on their faces from the effect of prostration. That is their description in the Tawrah. And their description in the Injil is that of a plant which puts out its shoot and strengthens it, so that it grows thick and stands firm on its stem, delighting those who sowed it, so that through them He may enrage the disbelievers. Allah has promised those among them who believe and do righteous deeds forgiveness and a great reward.',
         context: 'The celebrated description of the companions: combining steadfastness against opposition with tenderness within the community, cited as the defining character of the Muslim ummah.'
       }
     ]
@@ -1590,14 +1590,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '49:6',
-        arabic: 'يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِن جَآءَكُمْ فَاسِقٌۢ بِنَبَإٍ فَتَبَيَّنُوٓا۟',
-        translation: 'O you who have believed, if there comes to you a disobedient one with information, investigate.',
+        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ',
+        translation: 'O you who believe, if a wrongdoer brings you some news, verify it, so that you do not harm people in ignorance and then come to regret what you have done.',
         context: 'The Quranic foundation for the principle of verifying sources before acting on information, one of the central methodological principles of hadith scholarship and Islamic jurisprudence.'
       },
       {
         reference: '49:13',
-        arabic: 'يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًا وَقَبَآئِلَ لِتَعَارَفُوٓا۟',
-        translation: 'O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another.',
+        arabic: 'يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَكُمْ عِنْدَ اللَّهِ أَتْقَاكُمْ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ',
+        translation: 'O mankind, We created you from a male and a female, and made you into peoples and tribes so that you may know one another. Indeed, the most honoured of you in the sight of Allah is the most God-fearing of you. Indeed, Allah is All-Knowing, All-Aware.',
         context: 'The foundational Quranic statement of human equality and the positive purpose of diversity: mutual acquaintance and cooperation, not pride or discrimination. The criterion of honour is taqwa alone.'
       }
     ]
@@ -1687,8 +1687,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '52:21',
-        arabic: 'وَٱلَّذِينَ ءَامَنُوا۟ وَٱتَّبَعَتْهُمْ ذُرِّيَّتُهُم بِإِيمَٰنٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ',
-        translation: 'And those who believed and whose descendants followed them in faith, We will join with them their descendants.',
+        arabic: 'وَالَّذِينَ آمَنُوا وَاتَّبَعَتْهُمْ ذُرِّيَّتُهُمْ بِإِيمَانٍ أَلْحَقْنَا بِهِمْ ذُرِّيَّتَهُمْ وَمَا أَلَتْنَاهُمْ مِنْ عَمَلِهِمْ مِنْ شَيْءٍ ۚ كُلُّ امْرِئٍ بِمَا كَسَبَ رَهِينٌ',
+        translation: 'Those who believe, and whose offspring follow them in faith, We will unite them with their offspring, without depriving them of any of the reward of their deeds. Every person is held in pledge for what he has earned.',
         context: 'A verse of immense consolation: that the children of believers will be joined with their parents in Paradise by divine grace, even if their own deeds alone would not have merited this elevated station.'
       },
       {
@@ -1855,8 +1855,8 @@ export const SURAHS: SurahData[] = [
       },
       {
         reference: '57:20',
-        arabic: 'ٱعْلَمُوٓا۟ أَنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌۢ بَيْنَكُمْ وَتَكَاثُرٌ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَٰدِ',
-        translation: 'Know that the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children.',
+        arabic: 'اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌ بَيْنَكُمْ وَتَكَاثُرٌ فِي الْأَمْوَالِ وَالْأَوْلَادِ ۖ كَمَثَلِ غَيْثٍ أَعْجَبَ الْكُفَّارَ نَبَاتُهُ ثُمَّ يَهِيجُ فَتَرَاهُ مُصْفَرًّا ثُمَّ يَكُونُ حُطَامًا ۖ وَفِي الْآخِرَةِ عَذَابٌ شَدِيدٌ وَمَغْفِرَةٌ مِنَ اللَّهِ وَرِضْوَانٌ ۚ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ',
+        translation: 'Know that the life of this world is only play, amusement, adornment, boasting among yourselves and rivalry in wealth and children. It is like rain whose resulting growth delights the farmers; then it withers and you see it turn yellow, and then it crumbles to debris. In the Hereafter there is severe punishment, and also forgiveness from Allah and His good pleasure. The life of this world is nothing but the enjoyment of delusion.',
         context: 'The Quran\'s most comprehensive description of worldly life\'s fleeting nature, listing five stages of human attachment to the dunya that ultimately lead nowhere compared to divine forgiveness and the Garden.'
       }
     ]
@@ -1881,14 +1881,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '58:1',
-        arabic: 'قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا وَتَشْتَكِي إِلَى اللَّهِ',
-        translation: 'Certainly has Allah heard the speech of the one who argues with you concerning her husband and directs her complaint to Allah.',
+        arabic: 'قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا وَتَشْتَكِي إِلَى اللَّهِ وَاللَّهُ يَسْمَعُ تَحَاوُرَكُمَا ۚ إِنَّ اللَّهَ سَمِيعٌ بَصِيرٌ',
+        translation: 'Allah has certainly heard the words of the woman who pleaded with you concerning her husband and complained to Allah. Allah hears the conversation between you both. Indeed, Allah is All-Hearing, All-Seeing.',
         context: 'Allah affirms that He heard Khawlah\'s plea directly, establishing that every cry of the oppressed reaches Him and that divine law responds to human need.'
       },
       {
         reference: '58:7',
-        arabic: 'مَا يَكُونُ مِن نَّجْوَىٰ ثَلَاثَةٍ إِلَّا هُوَ رَابِعُهُمْ',
-        translation: 'There is no private conversation of three except that He is the fourth of them.',
+        arabic: 'أَلَمْ تَرَ أَنَّ اللَّهَ يَعْلَمُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۖ مَا يَكُونُ مِنْ نَجْوَىٰ ثَلَاثَةٍ إِلَّا هُوَ رَابِعُهُمْ وَلَا خَمْسَةٍ إِلَّا هُوَ سَادِسُهُمْ وَلَا أَدْنَىٰ مِنْ ذَٰلِكَ وَلَا أَكْثَرَ إِلَّا هُوَ مَعَهُمْ أَيْنَ مَا كَانُوا ۖ ثُمَّ يُنَبِّئُهُمْ بِمَا عَمِلُوا يَوْمَ الْقِيَامَةِ ۚ إِنَّ اللَّهَ بِكُلِّ شَيْءٍ عَلِيمٌ',
+        translation: 'Do you not see that Allah knows all that is in the heavens and all that is on the earth? There is no private conversation between three but He is the fourth of them, nor between five but He is the sixth of them, nor between fewer than that or more but He is with them wherever they may be. Then on the Day of Resurrection He will inform them of what they did. Indeed, Allah has knowledge of all things.',
         context: 'A foundational statement of Allah\'s omniscience, He is intimately aware of every secret counsel, instilling taqwa and guiding believers to transparency and integrity.'
       }
     ]
@@ -1913,14 +1913,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '59:18',
-        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ',
-        translation: 'O you who have believed, fear Allah. And let every soul look to what it has put forth for tomorrow.',
+        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ ۖ وَاتَّقُوا اللَّهَ ۚ إِنَّ اللَّهَ خَبِيرٌ بِمَا تَعْمَلُونَ',
+        translation: 'O you who believe, be mindful of Allah, and let every soul consider what it has sent ahead for tomorrow. And be mindful of Allah. Indeed, Allah is fully aware of what you do.',
         context: 'A foundational verse of moral accountability, every individual must audit their deeds in light of the Day of Judgement, making self-reckoning (muhasabah) a daily practice.'
       },
       {
         reference: '59:22',
-        arabic: 'هُوَ اللَّهُ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ عَالِمُ الْغَيْبِ وَالشَّهَادَةِ',
-        translation: 'He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed.',
+        arabic: 'هُوَ اللَّهُ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ ۖ عَالِمُ الْغَيْبِ وَالشَّهَادَةِ ۖ هُوَ الرَّحْمَٰنُ الرَّحِيمُ',
+        translation: 'He is Allah, other than whom there is no deity, Knower of the unseen and the seen. He is the Most Compassionate, the Most Merciful.',
         context: 'The opening of the celebrated triad of verses (22-24) containing a concentrated revelation of the Divine Names, which scholars regard as among the greatest theological passages in the Quran.'
       }
     ]
@@ -1945,14 +1945,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '60:4',
-        arabic: 'قَدْ كَانَتْ لَكُمْ أُسْوَةٌ حَسَنَةٌ فِي إِبْرَاهِيمَ وَالَّذِينَ مَعَهُ',
-        translation: 'There has already been for you an excellent pattern in Ibrahim and those with him.',
+        arabic: 'قَدْ كَانَتْ لَكُمْ أُسْوَةٌ حَسَنَةٌ فِي إِبْرَاهِيمَ وَالَّذِينَ مَعَهُ إِذْ قَالُوا لِقَوْمِهِمْ إِنَّا بُرَآءُ مِنْكُمْ وَمِمَّا تَعْبُدُونَ مِنْ دُونِ اللَّهِ كَفَرْنَا بِكُمْ وَبَدَا بَيْنَنَا وَبَيْنَكُمُ الْعَدَاوَةُ وَالْبَغْضَاءُ أَبَدًا حَتَّىٰ تُؤْمِنُوا بِاللَّهِ وَحْدَهُ إِلَّا قَوْلَ إِبْرَاهِيمَ لِأَبِيهِ لَأَسْتَغْفِرَنَّ لَكَ وَمَا أَمْلِكُ لَكَ مِنَ اللَّهِ مِنْ شَيْءٍ ۖ رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ',
+        translation: 'There is certainly for you an excellent example in Ibrahim and those with him, when they said to their people: We are free of you and of whatever you worship besides Allah. We reject you, and enmity and hatred have arisen between us and you for ever until you believe in Allah alone. The exception is what Ibrahim said to his father: I will surely ask forgiveness for you, though I have no power to secure anything for you from Allah. Our Lord, in You we have put our trust, to You we have turned in repentance, and to You is the final return.',
         context: 'Ibrahim\'s clear declaration of disavowal from his people\'s idolatry is presented as the normative model for the Muslim community\'s stance on theological loyalty and social allegiance.'
       },
       {
         reference: '60:8',
-        arabic: 'لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ',
-        translation: 'Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes, from being righteous toward them and acting justly toward them.',
+        arabic: 'لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُمْ مِنْ دِيَارِكُمْ أَنْ تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ',
+        translation: 'Allah does not forbid you, with regard to those who have not fought you because of your religion nor driven you out of your homes, from treating them kindly and dealing justly with them. Indeed, Allah loves those who act justly.',
         context: 'A foundational verse in Islamic ethics of inter-communal relations, establishing that justice and goodness toward peaceful non-Muslims is not merely permitted but mandated.'
       }
     ]
@@ -1977,14 +1977,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '61:6',
-        arabic: 'وَمُبَشِّرًا بِرَسُولٍ يَأْتِي مِن بَعْدِي اسْمُهُ أَحْمَدُ',
-        translation: 'And giving good tidings of a messenger to come after me, whose name is Ahmad.',
+        arabic: 'وَإِذْ قَالَ عِيسَى ابْنُ مَرْيَمَ يَا بَنِي إِسْرَائِيلَ إِنِّي رَسُولُ اللَّهِ إِلَيْكُمْ مُصَدِّقًا لِمَا بَيْنَ يَدَيَّ مِنَ التَّوْرَاةِ وَمُبَشِّرًا بِرَسُولٍ يَأْتِي مِنْ بَعْدِي اسْمُهُ أَحْمَدُ ۖ فَلَمَّا جَاءَهُمْ بِالْبَيِّنَاتِ قَالُوا هَٰذَا سِحْرٌ مُبِينٌ',
+        translation: 'And when Isa, son of Maryam, said: O Children of Israel, I am the Messenger of Allah to you, confirming the Tawrah that came before me and bringing good news of a Messenger to come after me, whose name is Ahmad. But when he came to them with clear proofs, they said: This is plain sorcery.',
         context: 'The words of \'Isa ibn Maryam foretelling the Prophet Muhammad by his name Ahmad, a passage Muslims cite as the Quranic evidence of Biblical prophecy of the final prophet.'
       },
       {
         reference: '61:10-11',
-        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا هَلْ أَدُلُّكُمْ عَلَىٰ تِجَارَةٍ تُنجِيكُم مِّنْ عَذَابٍ أَلِيمٍ',
-        translation: 'O you who have believed, shall I guide you to a transaction that will save you from a painful punishment?',
+        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا هَلْ أَدُلُّكُمْ عَلَىٰ تِجَارَةٍ تُنْجِيكُمْ مِنْ عَذَابٍ أَلِيمٍ ۝ تُؤْمِنُونَ بِاللَّهِ وَرَسُولِهِ وَتُجَاهِدُونَ فِي سَبِيلِ اللَّهِ بِأَمْوَالِكُمْ وَأَنْفُسِكُمْ ۚ ذَٰلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ',
+        translation: 'O you who believe, shall I guide you to a trade that will save you from a painful punishment? It is that you believe in Allah and His Messenger and strive in the way of Allah with your wealth and your lives. That is better for you, if only you knew.',
         context: 'The divine offer of a spiritual transaction, belief and striving with wealth and life, framed as the most profitable of all commerce, leading to forgiveness and eternal gardens.'
       }
     ]
@@ -2009,14 +2009,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '62:9',
-        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِن يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ',
-        translation: 'O you who have believed, when the call to prayer is made on the day of Friday, then proceed to the remembrance of Allah and leave trade.',
+        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ ۚ ذَٰلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ',
+        translation: 'O you who believe, when the call is made to prayer on Friday, hasten to the remembrance of Allah and leave off trading. That is better for you, if only you knew.',
         context: 'The Quranic command establishing the Friday prayer as a communal obligation and the primacy of dhikr over all worldly pursuits at that designated time.'
       },
       {
         reference: '62:2',
-        arabic: 'هُوَ الَّذِي بَعَثَ فِي الْأُمِّيِّينَ رَسُولًا مِّنْهُمْ',
-        translation: 'It is He who has sent among the unlettered a Messenger from themselves.',
+        arabic: 'هُوَ الَّذِي بَعَثَ فِي الْأُمِّيِّينَ رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِهِ وَيُزَكِّيهِمْ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَإِنْ كَانُوا مِنْ قَبْلُ لَفِي ضَلَالٍ مُبِينٍ',
+        translation: 'It is He who sent among the unlettered a Messenger from among themselves, reciting His verses to them, purifying them and teaching them the Book and wisdom, although before that they were in clear error.',
         context: 'Affirming the miraculous nature of the Prophet\'s mission, an unlettered man bringing a profound scripture to a people without a revealed book, as fulfilment of Ibrahim\'s prayer.'
       }
     ]
@@ -2041,14 +2041,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '63:1',
-        arabic: 'إِذَا جَاءَكَ الْمُنَافِقُونَ قَالُوا نَشْهَدُ إِنَّكَ لَرَسُولُ اللَّهِ',
-        translation: 'When the hypocrites come to you, they say, "We testify that you are the Messenger of Allah."',
+        arabic: 'إِذَا جَاءَكَ الْمُنَافِقُونَ قَالُوا نَشْهَدُ إِنَّكَ لَرَسُولُ اللَّهِ ۗ وَاللَّهُ يَعْلَمُ إِنَّكَ لَرَسُولُهُ وَاللَّهُ يَشْهَدُ إِنَّ الْمُنَافِقِينَ لَكَاذِبُونَ',
+        translation: 'When the hypocrites come to you, they say: We testify that you are indeed the Messenger of Allah. Allah knows that you are indeed His Messenger, and Allah testifies that the hypocrites are liars.',
         context: 'The surah opens by immediately contrasting their verbal testimony with divine knowledge of their falseness, establishing that verbal profession without sincerity is meaningless before Allah.'
       },
       {
         reference: '63:9',
-        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُلْهِكُمْ أَمْوَالُكُمْ وَلَا أَوْلَادُكُمْ عَن ذِكْرِ اللَّهِ',
-        translation: 'O you who have believed, let not your wealth and your children divert you from remembrance of Allah.',
+        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُلْهِكُمْ أَمْوَالُكُمْ وَلَا أَوْلَادُكُمْ عَنْ ذِكْرِ اللَّهِ ۚ وَمَنْ يَفْعَلْ ذَٰلِكَ فَأُولَٰئِكَ هُمُ الْخَاسِرُونَ',
+        translation: 'O you who believe, do not let your wealth or your children distract you from the remembrance of Allah. Whoever does that, it is they who are the losers.',
         context: 'A universal warning addressed to all believers, not just hypocrites, the love of wealth and children can gradually displace divine remembrance, producing spiritual blindness without outright rejection of faith.'
       }
     ]
@@ -2073,14 +2073,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '64:9',
-        arabic: 'يَوْمَ يَجْمَعُكُمْ لِيَوْمِ الْجَمْعِ ذَٰلِكَ يَوْمُ التَّغَابُنِ',
-        translation: 'The Day He will assemble you for the Day of Assembly, that is the Day of Mutual Disillusion.',
+        arabic: 'يَوْمَ يَجْمَعُكُمْ لِيَوْمِ الْجَمْعِ ۖ ذَٰلِكَ يَوْمُ التَّغَابُنِ ۗ وَمَنْ يُؤْمِنْ بِاللَّهِ وَيَعْمَلْ صَالِحًا يُكَفِّرْ عَنْهُ سَيِّئَاتِهِ وَيُدْخِلْهُ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا ۚ ذَٰلِكَ الْفَوْزُ الْعَظِيمُ',
+        translation: 'On the Day He gathers you for the Day of Assembly, that will be the Day of mutual loss and gain. Whoever believes in Allah and does righteous deeds, He will remove from him his misdeeds and admit him to gardens beneath which rivers flow, to abide there for ever. That is the supreme success.',
         context: 'The central image of the surah, all humanity assembled and the full extent of their choices revealed, producing a comprehensive reckoning of gains and losses that no worldly audit can match.'
       },
       {
         reference: '64:11',
-        arabic: 'مَا أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ اللَّهِ',
-        translation: 'No disaster strikes except by permission of Allah. And whoever believes in Allah, He will guide his heart.',
+        arabic: 'مَا أَصَابَ مِنْ مُصِيبَةٍ إِلَّا بِإِذْنِ اللَّهِ ۗ وَمَنْ يُؤْمِنْ بِاللَّهِ يَهْدِ قَلْبَهُ ۚ وَاللَّهُ بِكُلِّ شَيْءٍ عَلِيمٌ',
+        translation: 'No calamity strikes except by the permission of Allah. And whoever believes in Allah, He guides his heart. Allah has knowledge of all things.',
         context: 'A profound consolation, every trial occurs by divine permission, and the one who responds with faith finds that Allah guides the heart through the loss rather than leaving it in confusion.'
       }
     ]
@@ -2105,14 +2105,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '65:2-3',
-        arabic: 'وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ',
-        translation: 'And whoever fears Allah, He will make for him a way out. And will provide for him from where he does not expect.',
+        arabic: 'فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَأَمْسِكُوهُنَّ بِمَعْرُوفٍ أَوْ فَارِقُوهُنَّ بِمَعْرُوفٍ وَأَشْهِدُوا ذَوَيْ عَدْلٍ مِنْكُمْ وَأَقِيمُوا الشَّهَادَةَ لِلَّهِ ۚ ذَٰلِكُمْ يُوعَظُ بِهِ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ ۚ وَمَنْ يَتَّقِ اللَّهَ يَجْعَلْ لَهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا',
+        translation: 'When they are about to reach the end of their waiting period, either retain them honourably or part from them honourably. Call to witness two just people from among you, and give testimony for the sake of Allah. That is the advice given to whoever believes in Allah and the Last Day. Whoever is mindful of Allah, He will make for him a way out, and will provide for him from where he does not expect. Whoever puts his trust in Allah, He is sufficient for him. Indeed, Allah will accomplish His purpose. Allah has set a measure for all things.',
         context: 'One of the most beloved verses in the Quran, embedded in family law legislation, it universalises the promise that taqwa always opens a path forward and that divine provision comes from unexpected sources.'
       },
       {
         reference: '65:3',
-        arabic: 'وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ',
-        translation: 'And whoever relies upon Allah, then He is sufficient for him.',
+        arabic: 'وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا',
+        translation: 'And He will provide for him from where he does not expect. Whoever puts his trust in Allah, He is sufficient for him. Indeed, Allah will accomplish His purpose. Allah has set a measure for all things.',
         context: 'A foundational statement of tawakkul, complete reliance on Allah as the ultimate sufficiency, whether in the crisis of divorce or any other life difficulty.'
       }
     ]
@@ -2137,14 +2137,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '66:6',
-        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا قُوا أَنفُسَكُمْ وَأَهْلِيكُمْ نَارًا',
-        translation: 'O you who have believed, protect yourselves and your families from a Fire.',
+        arabic: 'يَا أَيُّهَا الَّذِينَ آمَنُوا قُوا أَنْفُسَكُمْ وَأَهْلِيكُمْ نَارًا وَقُودُهَا النَّاسُ وَالْحِجَارَةُ عَلَيْهَا مَلَائِكَةٌ غِلَاظٌ شِدَادٌ لَا يَعْصُونَ اللَّهَ مَا أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ',
+        translation: 'O you who believe, protect yourselves and your families from a Fire whose fuel is people and stones, over which are angels, stern and strong, who do not disobey Allah in what He commands them and do what they are commanded.',
         context: 'The Quranic basis for the Islamic concept of family religious education, parents bear a spiritual responsibility not merely for their own souls but for the spiritual formation of those in their care.'
       },
       {
         reference: '66:11',
-        arabic: 'وَضَرَبَ اللَّهُ مَثَلًا لِّلَّذِينَ آمَنُوا امْرَأَتَ فِرْعَوْنَ',
-        translation: 'And Allah presents an example of those who believed: the wife of Pharaoh.',
+        arabic: 'وَضَرَبَ اللَّهُ مَثَلًا لِلَّذِينَ آمَنُوا امْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ابْنِ لِي عِنْدَكَ بَيْتًا فِي الْجَنَّةِ وَنَجِّنِي مِنْ فِرْعَوْنَ وَعَمَلِهِ وَنَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ',
+        translation: 'Allah sets forth as an example for those who believe the wife of Firawn, when she said: My Lord, build for me a house near You in Paradise, save me from Firawn and his deeds, and save me from the wrongdoing people.',
         context: 'Asiyah bint Muzahim, wife of the greatest tyrant in the Quran, is upheld as a supreme model of faith, demonstrating that proximity to evil does not prevent salvation, only one\'s own choices matter.'
       }
     ]
@@ -2169,8 +2169,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '67:1-2',
-        arabic: 'تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ۝ الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا',
-        translation: 'Blessed is He in whose hand is dominion, and He is over all things competent. He who created death and life to test you as to which of you is best in deed.',
+        arabic: 'تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ۝ الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ الْعَزِيزُ الْغَفُورُ',
+        translation: 'Blessed is He in whose hand is all sovereignty, and He has power over all things; He who created death and life to test which of you is best in deeds. He is the Almighty, the Most Forgiving.',
         context: 'The opening verses frame the entire human experience as a test of deeds, life and death are both created for the purpose of examining moral excellence, not merely biological existence.'
       },
       {
@@ -2298,14 +2298,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '71:10-12',
-        arabic: 'فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا ۝ يُرْسِلِ السَّمَاءَ عَلَيْكُم مِّدْرَارًا',
-        translation: 'I said: Ask forgiveness of your Lord, He is indeed Forgiving. He will send the sky upon you in showers and give you increase in wealth and children.',
+        arabic: 'فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا ۝ يُرْسِلِ السَّمَاءَ عَلَيْكُمْ مِدْرَارًا ۝ وَيُمْدِدْكُمْ بِأَمْوَالٍ وَبَنِينَ وَيَجْعَلْ لَكُمْ جَنَّاتٍ وَيَجْعَلْ لَكُمْ أَنْهَارًا',
+        translation: 'And I said: Seek forgiveness from your Lord. Indeed, He is ever Most Forgiving. He will send down upon you abundant rain from the sky, increase you in wealth and children, and grant you gardens and grant you rivers.',
         context: 'Nuh\'s call links repentance to material and ecological blessing, a scriptural basis for the Islamic understanding that divine forgiveness has worldly as well as spiritual consequences.'
       },
       {
         reference: '71:28',
-        arabic: 'رَّبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ',
-        translation: 'My Lord, forgive me and my parents and whoever enters my house as a believer and the believing men and believing women.',
+        arabic: 'رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَنْ دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا',
+        translation: 'My Lord, forgive me and my parents, whoever enters my house as a believer, and all the believing men and believing women. And do not increase the wrongdoers except in ruin.',
         context: 'Nuh\'s closing supplication, after centuries of rejection he prays not for himself alone but for all believers across time, modelling the expansive compassion of the prophetic heart.'
       }
     ]
@@ -2330,8 +2330,8 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '72:1-2',
-        arabic: 'قُلْ أُوحِيَ إِلَيَّ أَنَّهُ اسْتَمَعَ نَفَرٌ مِّنَ الْجِنِّ فَقَالُوا إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا ۝ يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ',
-        translation: 'Say: It has been revealed to me that a group of jinn listened and said: Indeed we have heard a wondrous Quran. It guides to right conduct, and we have believed in it.',
+        arabic: 'قُلْ أُوحِيَ إِلَيَّ أَنَّهُ اسْتَمَعَ نَفَرٌ مِنَ الْجِنِّ فَقَالُوا إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا ۝ يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ ۖ وَلَنْ نُشْرِكَ بِرَبِّنَا أَحَدًا',
+        translation: 'Say: It has been revealed to me that a group of the jinn listened and said: Indeed, we have heard a wonderful Quran. It guides to the right way, so we have believed in it, and we will never associate anyone with our Lord.',
         context: 'The jinn\'s spontaneous recognition of the Quran\'s wonder and guidance, without the benefit of seeing miracles or meeting the Prophet, illustrates the Quran\'s innate power to convince pure hearts.'
       },
       {
@@ -2400,8 +2400,8 @@ export const SURAHS: SurahData[] = [
       },
       {
         reference: '74:31',
-        arabic: 'وَمَا جَعَلْنَا أَصْحَابَ النَّارِ إِلَّا مَلَائِكَةً',
-        translation: 'And We have not made the keepers of the Fire except angels.',
+        arabic: 'وَمَا جَعَلْنَا أَصْحَابَ النَّارِ إِلَّا مَلَائِكَةً ۙ وَمَا جَعَلْنَا عِدَّتَهُمْ إِلَّا فِتْنَةً لِلَّذِينَ كَفَرُوا لِيَسْتَيْقِنَ الَّذِينَ أُوتُوا الْكِتَابَ وَيَزْدَادَ الَّذِينَ آمَنُوا إِيمَانًا ۙ وَلَا يَرْتَابَ الَّذِينَ أُوتُوا الْكِتَابَ وَالْمُؤْمِنُونَ ۙ وَلِيَقُولَ الَّذِينَ فِي قُلُوبِهِمْ مَرَضٌ وَالْكَافِرُونَ مَاذَا أَرَادَ اللَّهُ بِهَٰذَا مَثَلًا ۚ كَذَٰلِكَ يُضِلُّ اللَّهُ مَنْ يَشَاءُ وَيَهْدِي مَنْ يَشَاءُ ۚ وَمَا يَعْلَمُ جُنُودَ رَبِّكَ إِلَّا هُوَ ۚ وَمَا هِيَ إِلَّا ذِكْرَىٰ لِلْبَشَرِ',
+        translation: 'We have appointed none but angels as keepers of the Fire, and We have made their number only as a trial for those who disbelieve, so that those given the Scripture may be certain, and those who believe may increase in faith, so that neither those given the Scripture nor the believers may be in doubt, and so that those with sickness in their hearts and the disbelievers may say: What does Allah mean by this example? In this way Allah leaves astray whom He wills and guides whom He wills. None knows the forces of your Lord except Him. This is nothing but a reminder to mankind.',
         context: 'Part of the divine explanation of the nineteen guardians, chosen to be angels rather than humans so that no claim of overpowering them could be entertained, and their number serves as a trial of faith.'
       }
     ]
@@ -2592,8 +2592,8 @@ export const SURAHS: SurahData[] = [
       },
       {
         reference: '80:34-37',
-        arabic: 'يَوْمَ يَفِرُّ الْمَرْءُ مِنْ أَخِيهِ ۝ وَأُمِّهِ وَأَبِيهِ ۝ وَصَاحِبَتِهِ وَبَنِيهِ',
-        translation: 'On the Day a man will flee from his brother and his mother and his father and his wife and his children.',
+        arabic: 'يَوْمَ يَفِرُّ الْمَرْءُ مِنْ أَخِيهِ ۝ وَأُمِّهِ وَأَبِيهِ ۝ وَصَاحِبَتِهِ وَبَنِيهِ ۝ لِكُلِّ امْرِئٍ مِنْهُمْ يَوْمَئِذٍ شَأْنٌ يُغْنِيهِ',
+        translation: 'On the Day a person will flee from his own brother, from his mother and his father, and from his wife and his children. For each of them that Day there will be concern enough to occupy him.',
         context: 'The most intimate human bonds are shattered by the terror of the Day, the very relationships that defined earthly identity become irrelevant before individual accountability.'
       }
     ]
@@ -2877,14 +2877,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '89:27-30',
-        arabic: 'يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً',
-        translation: 'O tranquil soul, return to your Lord, well-pleased and pleasing to Him.',
+        arabic: 'يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ۝ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَرْضِيَّةً ۝ فَادْخُلِي فِي عِبَادِي ۝ وَادْخُلِي جَنَّتِي',
+        translation: 'O soul at peace, return to your Lord, well pleased and well pleasing to Him. So enter among My servants, and enter My Paradise.',
         context: 'One of the most beloved verses of the Quran, describing the blessed state of the righteous soul at death and on the Day of Judgement, mutual contentment between the servant and Allah.'
       },
       {
         reference: '89:15-16',
-        arabic: 'فَأَمَّا الْإِنسَانُ إِذَا مَا ابْتَلَاهُ رَبُّهُ فَأَكْرَمَهُ وَنَعَّمَهُ فَيَقُولُ رَبِّي أَكْرَمَنِ',
-        translation: 'As for man, when his Lord tries him and is generous to him and favours him, he says, "My Lord has honoured me."',
+        arabic: 'فَأَمَّا الْإِنْسَانُ إِذَا مَا ابْتَلَاهُ رَبُّهُ فَأَكْرَمَهُ وَنَعَّمَهُ فَيَقُولُ رَبِّي أَكْرَمَنِ ۝ وَأَمَّا إِذَا مَا ابْتَلَاهُ فَقَدَرَ عَلَيْهِ رِزْقَهُ فَيَقُولُ رَبِّي أَهَانَنِ',
+        translation: 'As for man, when his Lord tests him by honouring him and blessing him, he says: My Lord has honoured me. But when He tests him by restricting his provision, he says: My Lord has humiliated me.',
         context: 'The surah diagnoses a core human delusion: measuring divine love by worldly gain and loss, rather than by true guidance and righteousness.'
       }
     ]
@@ -2973,8 +2973,8 @@ export const SURAHS: SurahData[] = [
       },
       {
         reference: '92:20-21',
-        arabic: 'وَمَا لِأَحَدٍ عِندَهُ مِن نِّعْمَةٍ تُجْزَىٰ ۝ إِلَّا ابْتِغَاءَ وَجْهِ رَبِّهِ الْأَعْلَىٰ',
-        translation: 'And not for anyone who has done him a favour to be rewarded, but only seeking the face of his Lord, the Most High.',
+        arabic: 'إِلَّا ابْتِغَاءَ وَجْهِ رَبِّهِ الْأَعْلَىٰ ۝ وَلَسَوْفَ يَرْضَىٰ',
+        translation: 'But only seeking the Face of his Lord, the Most High. And he will surely be well pleased.',
         context: 'The purest description of sincerity (ikhlas) in giving: spending not for gratitude, reputation, or return, but solely for the pleasure of Allah.'
       }
     ]
@@ -3145,14 +3145,14 @@ export const SURAHS: SurahData[] = [
     notableVerses: [
       {
         reference: '98:5',
-        arabic: 'وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ',
-        translation: 'And they were not commanded except to worship Allah, sincere to Him in religion, inclining to truth, and to establish prayer and to give zakah.',
+        arabic: 'وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ ۚ وَذَٰلِكَ دِينُ الْقَيِّمَةِ',
+        translation: 'Yet they were commanded only to worship Allah, devoting religion sincerely to Him and inclining to the truth, to establish the prayer and to give zakah. That is the upright religion.',
         context: 'A comprehensive distillation of the essence of all divine religion: sincere monotheism, consistent prayer, and charitable giving. Scholars regard this verse as encapsulating the maqasid (objectives) of Islamic practice.'
       },
       {
         reference: '98:7-8',
-        arabic: 'إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أُولَٰئِكَ هُمْ خَيْرُ الْبَرِيَّةِ',
-        translation: 'Indeed, those who have believed and done righteous deeds, those are the best of creatures.',
+        arabic: 'إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أُولَٰئِكَ هُمْ خَيْرُ الْبَرِيَّةِ ۝ جَزَاؤُهُمْ عِنْدَ رَبِّهِمْ جَنَّاتُ عَدْنٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا ۖ رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ ۚ ذَٰلِكَ لِمَنْ خَشِيَ رَبَّهُ',
+        translation: 'Indeed, those who believe and do righteous deeds are the best of created beings. Their reward with their Lord is gardens of perpetual residence beneath which rivers flow, where they will abide for ever. Allah is pleased with them and they are pleased with Him. That is for whoever stands in awe of his Lord.',
         context: 'The Companions quoted this verse with joy. The Prophet confirmed to Ibn Abi Rawaha that "you and your companions are the best of creatures", but scholarly consensus is that the description applies to all true believers throughout time.'
       }
     ]
