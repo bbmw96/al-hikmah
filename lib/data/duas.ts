@@ -1064,7 +1064,7 @@ export const DUAS: Dua[] = [
     source: "Quran, Surah Al 'Imran 3:8",
     category: 'from-quran',
     occasion: 'When feeling the pull of doubt, temptation, or after entering upon guidance',
-    virtue: "Umm Salama (ra) reported the Prophet ﷺ said the hearts of the sons of Adam are between the fingers of the Most Merciful and He turns them however He wills. Then he would frequently recite this verse (Tirmidhi 3522).",
+    virtue: "Umm Salama (ra) reported that the most frequent supplication of the Prophet ﷺ was: O Turner of hearts, keep my heart firm upon Your religion. He explained that every human heart is between two of the Fingers of Allah: whom He wills He keeps firm, and whom He wills He lets stray (Tirmidhi 3522). This verse asks for that same steadfastness.",
   },
   {
     id: 'quran-rabbana-ighfir',
@@ -1097,7 +1097,7 @@ export const DUAS: Dua[] = [
     source: "Quran, Surah Yusuf 12:101, the dua of Yusuf ﷺ upon reunion with his family",
     category: 'from-quran',
     occasion: 'At times of thankful reflection on Allah\'s favours, or as a general dua for a righteous ending',
-    virtue: "Yusuf ﷺ said this at the summit of his worldly restoration, king, reunited with his father and brothers, forgiver of those who had wronged him, showing that worldly success is not the goal; a Muslim death is.",
+    virtue: "Yusuf ﷺ said this at the summit of his worldly restoration, holding high authority, reunited with his father and brothers, forgiver of those who had wronged him, showing that worldly success is not the goal; a Muslim death is.",
   },
   {
     id: 'quran-yunus-la-ilaha',
