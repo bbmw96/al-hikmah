@@ -6,7 +6,10 @@ import { PROPHET_WARS_CONTENT } from '@/lib/i18n/content/prophet-wars-content';
 import type { ProphetWarsContentKey } from '@/lib/i18n/content/prophet-wars-content';
 
 /** Sections currently wired. Grows as content is added. */
-const PW_WIRED: readonly number[] = [1, 2, 3, 4, 5, 6, 7, 8, 9] as const;
+const PW_WIRED: readonly number[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] as const;
+
+/** `indev_N` notices still shown. Add a number here to announce a section before it is written. */
+const PW_PENDING: readonly number[] = [];
 
 /** Sections that carry an optional `pw_N_note` (Isra'iliyyat flag or scholar's clarification). */
 const PW_WITH_NOTE: readonly number[] = [7] as const;
@@ -56,13 +59,14 @@ export function ProphetWarsContent() {
         ))}
 
         {/* In development */}
+        {PW_PENDING.length > 0 && (
         <section className="card-islamic bg-forest/5 border-l-4 border-gold">
           <h2 className="section-title font-garamond text-xl md:text-2xl font-semibold text-forest mb-3">
             {tc('indev_h')}
           </h2>
           <p className="text-forest/75 leading-relaxed text-sm mb-4 italic">{tc('indev_intro')}</p>
           <ul className="space-y-2">
-            {[1, 2, 3, 4, 5, 6].map(n => (
+            {PW_PENDING.map(n => (
               <li key={n} className="flex gap-2 text-forest/75 text-sm leading-relaxed">
                 <span className="text-gold mt-1 flex-shrink-0" aria-hidden="true">•</span>
                 <span>{tc(k(`indev_${n}`))}</span>
@@ -70,6 +74,7 @@ export function ProphetWarsContent() {
             ))}
           </ul>
         </section>
+        )}
 
       </div>
     </>
