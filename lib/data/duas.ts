@@ -848,7 +848,7 @@ export const DUAS: Dua[] = [
     arabic: "اللَّهُمَّ تَقَبَّلْ مِنَّا ، إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
     transliteration: "Allahumma taqabbal minna, innaka antas-Sami'ul-'Alim.",
     meaning: 'O Allah, accept from us. Indeed, You are the Hearing, the Knowing.',
-    source: 'The dua of Ibrahim ﷺ at the Ka\'ba (Quran 2:127), adopted by the Companions for the acceptance of any act of worship',
+    source: 'Adapted from the dua of Ibrahim ﷺ and Ismail at the Ka\'ba (Quran 2:127, where it begins Rabbana), commonly said to ask acceptance of an act of worship',
     category: 'ramadan',
     occasion: 'When giving Zakat al-Fitr (obligatory charity at the end of Ramadan, given before Eid prayer)',
     virtue: "The Prophet ﷺ made Zakat al-Fitr obligatory to purify the fasting person from any idle or obscene talk during the fast, and to feed the poor. Ibn Abbas (ra) said whoever gives it before the prayer, it is accepted zakat; whoever gives it after, it is ordinary charity (Abu Dawud 1609).",
@@ -862,7 +862,7 @@ export const DUAS: Dua[] = [
     source: 'Jami at-Tirmidhi 3451',
     category: 'ramadan',
     occasion: 'On sighting the crescent of Shawwal, marking the end of Ramadan and the start of Eid al-Fitr',
-    virtue: "Every new crescent is a marker of blessing. The transition from Ramadan to Shawwal is a moment of gratitude, and Ramadan is 'sealed' with six days of fasting in Shawwal, whose reward the Prophet ﷺ said is 'like fasting the whole year' (Muslim 1164).",
+    virtue: "Every new crescent is a marker of blessing. The transition from Ramadan to Shawwal is a moment of gratitude, and Ramadan is 'sealed' with six days of fasting in Shawwal: the Prophet ﷺ said that whoever fasts Ramadan and then follows it with six days of Shawwal, it is 'like fasting the whole year' (Muslim 1164).",
   },
 
   // --- DAILY LIFE (further expansion) ---
@@ -875,7 +875,7 @@ export const DUAS: Dua[] = [
     source: 'Sahih al-Bukhari 5376, Sahih Muslim 2022',
     category: 'daily-life',
     occasion: 'Before beginning any meal or drink; if forgotten, one says: Bismillahi awwalahu wa akhirah (In the name of Allah, at its beginning and its end)',
-    virtue: "The Prophet ﷺ said: 'When one of you eats, let him mention the name of Allah. If he forgets at the start, let him say: Bismillahi awwalahu wa akhirah.' Aisha (ra) reported: 'The Prophet ﷺ was eating with six of his companions when a bedouin came and ate up in two mouthfuls. The Prophet ﷺ said: If he had said Bismillah, it would have sufficed you' (Tirmidhi 1858).",
+    virtue: "The Prophet ﷺ said: 'When one of you eats, let him mention the name of Allah. If he forgets at the start, let him say: Bismillahi awwalahu wa akhirah.' Aisha (ra) reported: 'The Prophet ﷺ was eating with six of his companions when a bedouin came and ate it all up in two mouthfuls. The Prophet ﷺ said: If he had said Bismillah, it would have sufficed you' (Tirmidhi 1858).",
   },
   {
     id: 'daily-after-eating',
@@ -890,14 +890,14 @@ export const DUAS: Dua[] = [
   },
   {
     id: 'daily-simple-hamd',
-    title: 'A Shorter After-Meal Praise',
+    title: 'Another After-Meal Praise',
     arabic: "الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ رَبَّنَا",
     transliteration: "Alhamdu lillahi hamdan kathiran tayyiban mubarakan fih, ghayra makfiyyin wa la muwadda'in wa la mustaghnan 'anhu Rabbana.",
     meaning: 'All praise is for Allah, praise abundant, pure, and blessed; a praise not concluded, not bidden farewell to, and never in less need of, our Lord.',
     source: 'Sahih al-Bukhari 5458',
     category: 'daily-life',
     occasion: 'After eating or drinking; used interchangeably with the shorter Alhamdulillah after meals',
-    virtue: 'The Prophet ﷺ used to say this after his meals. The four phrases guard against ingratitude: not finished, not abandoned, not lessened in need.',
+    virtue: 'The Prophet ﷺ used to say this after his meals. The three phrases guard against ingratitude: not finished, not abandoned, not lessened in need.',
   },
   {
     id: 'daily-drinking-water',
