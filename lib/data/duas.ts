@@ -1119,7 +1119,7 @@ export const DUAS: Dua[] = [
     source: 'Quran, Surah al-Anbiya 21:83',
     category: 'from-quran',
     occasion: 'When afflicted with prolonged illness or physical suffering',
-    virtue: "Ayyub ﷺ endured years of illness, loss of wealth, and loss of family, yet his complaint to Allah was a whisper, not a demand but an acknowledgement of Allah's mercy. Allah restored his health, family, and doubled his wealth (Surah Sad 38:41-44).",
+    virtue: "Ayyub ﷺ endured years of illness, loss of wealth, and loss of family, yet his complaint to Allah was a whisper, not a demand but an acknowledgement of Allah's mercy. Allah restored his health and gave him back his family, with as many again (Surah Sad 38:41-44).",
   },
   {
     id: 'quran-musa-sharh',
@@ -1140,8 +1140,8 @@ export const DUAS: Dua[] = [
     meaning: 'My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.',
     source: "Quran, Surah Al 'Imran 3:38",
     category: 'from-quran',
-    occasion: 'When yearning for children, when parents facing infertility, and at times of spiritual longing for continuity',
-    virtue: "Zakariyya ﷺ was elderly and his wife barren, yet he asked Allah for a child, and Allah gave him Yahya ﷺ, a chief and chaste and prophet from among the righteous. The dua reminds us: no natural obstacle can defeat divine will.",
+    occasion: 'When yearning for children, when parents are facing infertility, and at times of spiritual longing for continuity',
+    virtue: "Zakariyya ﷺ was elderly and his wife barren, yet he asked Allah for a child, and Allah gave him Yahya ﷺ, a noble leader, chaste, and a prophet from among the righteous. The dua reminds us: no natural obstacle can defeat divine will.",
   },
   {
     id: 'quran-al-anfal-imshi',
@@ -1152,7 +1152,7 @@ export const DUAS: Dua[] = [
     source: 'Quran, Surah al-Baqarah 2:250, the words of the small band with Talut before facing Jalut (Goliath)',
     category: 'from-quran',
     occasion: 'When facing overwhelming opposition or a massive test, in the moment of confrontation',
-    virtue: "The small band of believers who crossed the river with Talut said this facing the vastly larger army of Jalut. Then Dawud ﷺ, still young, killed Jalut with a single stone. Allah taught us that patience + firmness + His help is the recipe for victory, not numbers.",
+    virtue: "The small band of believers who crossed the river with Talut said this facing the vastly larger army of Jalut. Then Dawud ﷺ, still young, killed Jalut (2:251). Allah taught us that patience + firmness + His help is the recipe for victory, not numbers.",
   },
   {
     id: 'quran-shukr-nimatik',
