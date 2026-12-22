@@ -1421,7 +1421,7 @@ export const DUAS: Dua[] = [
     meaning: 'O Allah, You are my Lord, there is no god but You. You created me and I am Your servant. I keep Your covenant and Your promise to the best of my ability. I seek refuge in You from the evil I have done. I acknowledge Your blessings upon me, and I acknowledge my sin. So forgive me, for none forgives sins but You.',
     source: 'Sahih al-Bukhari 6306',
     category: 'morning-evening',
-    occasion: 'Once in the morning after Fajr, and once in the evening after Asr',
+    occasion: 'Once in the morning and once in the evening; saying it after Fajr and after Asr is customary',
     virtue: "The Prophet ﷺ said: 'Whoever says it in the morning with firm belief and dies that day before the evening, he will be among the people of Paradise. And whoever says it in the evening with firm belief and dies that night before the morning, he will be among the people of Paradise.'",
   },
   {
@@ -1432,7 +1432,7 @@ export const DUAS: Dua[] = [
     meaning: 'We have entered the morning and to Allah belongs all sovereignty. All praise is for Allah. There is no god but Allah alone, He has no partner. His is the sovereignty and His is all praise, and He is over all things omnipotent. My Lord, I ask You for the good of this day and the good that follows it, and I seek refuge in You from the evil of this day and the evil that follows it. My Lord, I seek refuge in You from laziness and the ill of old age. My Lord, I seek refuge in You from the torment of Hell and the torment of the grave.',
     source: 'Sahih Muslim 2723',
     category: 'morning-evening',
-    occasion: 'In the morning; in the evening replace "asbahna" with "amsayna""al-yawmi" with "al-laylati", and "kibar" phrasing accordingly',
+    occasion: 'In the morning. In the evening say \'amsayna wa amsal-mulku\' in place of \'asbahna wa asbahal-mulku\', \'hadhihil-laylati\' in place of \'hadhal-yawmi\', and \'ma ba\'daha\' in place of \'ma ba\'dah\'',
     virtue: "One of the Prophet's ﷺ most comprehensive morning/evening supplications, covering praise, tawhid, request for good, refuge from harm, and reminders of the Hereafter.",
   },
   {
