@@ -1665,18 +1665,18 @@ export const DUAS: Dua[] = [
     source: 'Sunan Ibn Majah 3846, sahih',
     category: 'morning-evening',
     occasion: 'When one wants to ask for good without leaving anything out',
-    virtue: "The Prophet ﷺ taught Aisha (ra) this comprehensive dua when she asked him to teach her a supplication he had made that was said to be all-encompassing. It is elegant because it doesn't require the servant to enumerate, it delegates.",
+    virtue: "The Prophet ﷺ taught Aisha (ra) this comprehensive dua, urging her towards words that gather every good (Sunan Ibn Majah 3846, al-Adab al-Mufrad 639). It is elegant because it doesn't require the servant to enumerate, it delegates.",
   },
   {
     id: 'me-mujibat-rahmatik',
     title: 'For the Necessitators of Mercy and Forgiveness',
     arabic: "اللَّهُمَّ إِنِّي أَسْأَلُكَ مُوجِبَاتِ رَحْمَتِكَ ، وَعَزَائِمَ مَغْفِرَتِكَ ، وَالسَّلَامَةَ مِنْ كُلِّ إِثْمٍ ، وَالْغَنِيمَةَ مِنْ كُلِّ بِرٍّ ، وَالْفَوْزَ بِالْجَنَّةِ ، وَالنَّجَاةَ مِنَ النَّارِ",
     transliteration: "Allahumma inni as'aluka mujibati rahmatik, wa 'aza'ima maghfiratik, was-salamata min kulli ithm, wal-ghanimata min kulli birr, wal-fawza bil-jannah, wan-najata minan-nar.",
-    meaning: 'O Allah, I ask You for the necessitators of Your mercy, the causes of Your forgiveness, safety from every sin, the winnings of every good deed, victory in Paradise, and rescue from the Fire.',
-    source: 'Jami at-Tirmidhi 3419, Sunan al-Bayhaqi, hasan',
+    meaning: 'O Allah, I ask You for the necessitators of Your mercy, the causes of Your forgiveness, safety from every sin, the winnings of every good deed, the attainment of Paradise, and rescue from the Fire.',
+    source: 'Al-Hakim, al-Mustadrak; a longer form is in Jami at-Tirmidhi 479; graded weak by al-Albani',
     category: 'morning-evening',
     occasion: 'Morning, evening, in prostration, and at any time of drawing near',
-    virtue: "The Prophet ﷺ said: 'The best of all supplications is the one containing all these requests.' Notice the sequence: mercy, then forgiveness, then piety, then success, then Paradise, then rescue, each is a step beyond the last.",
+    virtue: "This wording is reported from the Prophet ﷺ in al-Hakim's al-Mustadrak and, within a longer supplication, in Jami at-Tirmidhi 479, but al-Albani grades those chains weak, so no special reward should be attached to it. Notice the sequence: mercy, then forgiveness, then piety, then success, then Paradise, then rescue, each is a step beyond the last.",
   },
 
   // --- SEEKING FORGIVENESS (further expansion) ---
