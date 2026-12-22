@@ -1588,7 +1588,7 @@ export const DUAS: Dua[] = [
     source: 'Sahih Muslim 2726',
     category: 'morning-evening',
     occasion: 'A short but immensely weighty phrase; often repeated three times in the morning',
-    virtue: "The Prophet ﷺ came out of his house at midday and passed his wife Juwayriya (ra), who was still sitting in the same prayer place he had left her in at dawn. He said: 'You have not moved from your place since I left?' She said: 'Yes.' He said: 'I said four phrases three times after I left you. If they were weighed against everything you have said today, they would outweigh it.' Then he taught her this.",
+    virtue: "The Prophet ﷺ came out of his house in the forenoon and passed his wife Juwayriya (ra), who was still sitting in the same prayer place he had left her in at dawn. He said: 'You have not moved from your place since I left?' She said: 'Yes.' He said: 'I said four phrases three times after I left you. If they were weighed against everything you have said today, they would outweigh it.' Then he taught her this.",
   },
   {
     id: 'me-comprehensive-favour',
