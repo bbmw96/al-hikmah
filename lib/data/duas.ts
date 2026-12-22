@@ -1397,7 +1397,7 @@ export const DUAS: Dua[] = [
     meaning: 'There is no god but Allah.',
     source: 'Sahih al-Bukhari 3346, Sahih Muslim 2880',
     category: 'distress',
-    occasion: 'The Prophet ﷺ said this in moments of fright and taught that the shahada itself is the anchor of the frightened heart',
+    occasion: 'At a moment of sudden fear or alarm',
     virtue: "Zaynab bint Jahsh (ra) reported that the Prophet ﷺ once came to her alarmed, saying La ilaha illallah as he warned of trials to come (Bukhari 3346, Muslim 2880). In fear, the believer turns first to the affirmation of tawhid. There is no god but Allah, no other power, no other refuge, no other Lord.",
   },
   {
