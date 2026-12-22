@@ -1220,7 +1220,7 @@ export const DUAS: Dua[] = [
     source: 'Quran, Surah Yusuf 12:33',
     category: 'from-prophets',
     occasion: 'When faced with a compelling temptation and the only defence is Allah',
-    virtue: "Yusuf ﷺ was young, beautiful, and enslaved in the house of a powerful minister. The minister's wife locked seven doors and demanded him. He chose prison over sin, and asked Allah to protect him from his own inclination, not just from the woman. A model of self-awareness in the face of desire.",
+    virtue: "Yusuf ﷺ was young, beautiful, and enslaved in the house of a powerful minister. The minister's wife locked the doors and demanded him. He chose prison over sin, and asked Allah to protect him from his own inclination, not just from the woman. A model of self-awareness in the face of desire.",
   },
   {
     id: 'prophet-musa-fear',
@@ -1246,13 +1246,13 @@ export const DUAS: Dua[] = [
   },
   {
     id: 'prophet-ibrahim-progeny-lineage',
-    title: "Ibrahim's Legacy Dua: A Righteous Progeny and a Rememberer Among the Later Generations",
+    title: "Ibrahim's Legacy Dua: Wisdom, Righteous Company and a Truthful Name",
     arabic: "رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ ۝ وَاجْعَلْ لِي لِسَانَ صِدْقٍ فِي الْآخِرِينَ",
     transliteration: "Rabbi hab li hukman wa alhiqni bis-salihin. Waj'al li lisana sidqin fil-akhirin.",
     meaning: 'My Lord, grant me wisdom and join me with the righteous. And grant me a truthful mention among later generations.',
     source: 'Quran, Surah ash-Shu\'ara 26:83-84',
     category: 'from-prophets',
-    occasion: 'For legacy, righteous descendants, and a lasting name in truth',
+    occasion: 'For wisdom, righteous company, and a lasting name in truth',
     virtue: "Ibrahim ﷺ asked to be remembered by later generations in a way that pointed to Allah, and Allah granted it: the Muslims, Christians, and Jews all trace themselves to him. Every Muslim mentions him five times a day in the Ibrahimic salutation of the tashahhud.",
   },
   {
